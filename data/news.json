@@ -14,6 +14,530 @@
  ],
  "days": [
   {
+   "title": "近3日重大股票、期貨新聞整理（2026-12-14 至 2026-12-16）",
+   "compiled": "2026-12-16 06:57（臺灣時間）",
+   "sort_note": "各類別依新聞日期由近到遠排列，同日者以發布時間較晚者在前；所有新聞皆來自鉅亨網並已開啟原文核對發布時間，重點摘錄擷取自原文內容。",
+   "note": "本次不足5則的類別為 航運（3則）、Energy（3則）；其餘類別各5則。",
+   "categories": [
+    {
+     "name": "半導體",
+     "items": [
+      {
+       "no": 1,
+       "title": "美光「三大利多」助攻股價！財報本周登場、華爾街目標價喊到1900美元",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6693599",
+       "summary": "分析指出，對於美光科技(MU-US)來說，除了本周即將公布最新財報外，市場還看好三大利多有望進一步推升該股股價，包括最高可能達1,000億美元的庫藏股計畫、華爾街分析師持續看好，以及記憶體需求至少未來兩年將維持強勁。"
+      },
+      {
+       "no": 2,
+       "title": "Omdia預估2028年DRAM價格轉跌、供需反轉",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694465",
+       "summary": "隨著人工智慧基礎建設迎來爆發性成長，記憶體晶片市場正面臨強勁的景氣榮景。然而，知名市場研究機構 Omdia 周二(15日)在南韓首爾論壇上發表最新預測報告指出，用於 AI 資料中心、智慧型手機及個人電腦(PC)的關鍵動態隨機存取記憶體(DRAM)價格，預計將於 2028 年由漲轉跌。"
+      },
+      {
+       "no": 3,
+       "title": "宣告AI記憶體典範轉移 SK海力士：容量與價格競爭已結束",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694131",
+       "summary": "南韓半導體大廠SK海力士(SKHY-US)在美國舊金山舉行的國際電子元件會議(IEDM 2026)發表主題演講，正式揭示「整合AI記憶體平台」(Integrated AI Memory Platform)作為次世代技術戰略方向。"
+      },
+      {
+       "no": 4,
+       "title": "SK海力士計劃在日本宮城縣建設首個封裝測試工廠，擬2027年公布計劃",
+       "date": "2026-12-15",
+       "map": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%AC%E5%AE%AE%E5%9F%8E%E7%B8%A3",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694242",
+       "summary": "BlockBeats 消息，12 月 15 日，據日經新聞報導，韓國儲存晶片製造商 SK 海力士正與韓國及日本政府協調，計劃在日本宮城縣建設一座半導體後工序（封裝與測試）工廠，目標於 2027 年正式公佈投資計劃。"
+      },
+      {
+       "no": 5,
+       "title": "〈台股盤後〉台積電跌50元退守2,000元 電金通殺大盤挫926點守3萬6",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694216",
+       "summary": "美國科技股14日回挫，南韓股市今跌逾3%，台股今（15）日以36,560.97點開出，下跌467.20點，隨後在電子權值股與金融股走弱下，最低下探35,980.87點、一度跌逾千點。"
+      }
+     ]
+    },
+    {
+     "name": "AI",
+     "items": [
+      {
+       "no": 1,
+       "title": "Cloudflare拿下86億美元AI大單！簽下7年合約、股價今年飆漲58%",
+       "date": "2026-12-16",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6693594",
+       "summary": "美國網路安全與雲端服務商Cloudflare(NET-US) 宣布，旗下「Cloudflare Everywhere」計畫敲定首筆合作交易，與一家未具名的美國人工智慧（AI）公司簽署為期7年的合作協議，合約總額超過86億美元，不僅創下Cloudflare成立以來最大規模的單筆交易，也被公司視為擴大AI基礎設施業務的重要起點。"
+      },
+      {
+       "no": 2,
+       "title": "CoreWeave獲43億美元融資！借貸成本降至7.4%  華爾街續挺AI基礎建設？",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6693598",
+       "summary": "人工智慧（AI）雲端服務商 CoreWeave(CRWV-US) 儘管即將被剔除出那斯達克100指數，且今年股價大幅走弱，仍成功取得一筆規模龐大的新貸款，且借貸利率更低。"
+      },
+      {
+       "no": 3,
+       "title": "黃仁勳重掌「AI央行」！傳給亞馬遜、Meta超長付款期",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694652",
+       "summary": "據《巴隆周刊》報導，輝達 (NVDA-US) 周一 (14 日) 收跌 3.1%，報 123.62 美元，跌破執行長黃仁勳復職前最後一個交易日的水準，吐回復職以來的全部漲幅。"
+      },
+      {
+       "no": 4,
+       "title": "AI算力多久能變成營收？甲骨文揭資料中心供電後平均不到35天",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694083",
+       "summary": "投資人關注人工智慧(AI)基建投資何時能帶來回報，甲骨文(ORCL-US)在周一(14日)的財報中提供了以下線索：資料中心從具備供電條件到開始創造營收，平均不到35天。"
+      },
+      {
+       "no": 5,
+       "title": "美跨黨派提出先進AI國安監管法案 賦予商務部緊急處置權",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694532",
+       "summary": "美國共和黨參議員班克斯(Jim Banks)與民主黨參議員金(Andy Kim)聯合提出跨黨派立法《前沿模型可見度法案》(Frontier Model Visibility Act)。"
+      }
+     ]
+    },
+    {
+     "name": "金融",
+     "items": [
+      {
+       "no": 1,
+       "title": "搶進柔新經濟特區商機！台中銀新山服務處開業 成首家插旗柔佛台資銀",
+       "date": "2026-12-16",
+       "map": "https://www.google.com/maps/search/?api=1&query=%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E6%9F%94%E4%BD%9B%E5%B7%9E%E6%96%B0%E5%B1%B1",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694745",
+       "summary": "2026年10月新山共同服務處正式開業，成為台中銀行在馬來西亞的第五處據點，更是首家進駐柔佛的台資銀行，展現深耕當地、擴大海外服務版圖的決心。新山位於馬來西亞柔佛州，鄰近新加坡，具備優越的地理位置及區域經貿優勢，加上「柔佛－新加坡經濟特區」（JS-SEZ）推動，以及新柔捷運系統（RTS）預計於2027年通車，可望進一步促進新馬跨境經貿往來、投資及產業合作，為區域經濟發展注入強勁動能。"
+      },
+      {
+       "no": 2,
+       "title": "防駭客遠端操控手機 中信銀推多重驗證與「手機搖一搖」機制",
+       "date": "2026-12-16",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694741",
+       "summary": "為防範不法人士透過不明來源APP誘導民眾開啟「無障礙服務」或「螢幕共享」權限，進而遠端操控手機、側錄網銀密碼盜轉資產，中信銀行宣布，即日起正式升級「網路銀行非約定帳號轉帳」與「提高轉帳額度」驗證機制，並導入首創的「手機搖一搖」防駭驗證，透過多重身分把關強化客戶數位金融安全。"
+      },
+      {
+       "no": 3,
+       "title": "股市巨震壽險承壓！13家金控11月獲利月減36% 前11月仍大賺6907億元",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694731",
+       "summary": "13家上市金控2026年11月自結獲利全數出爐！受全球股債市場震盪及科技股回檔影響，整體金控單月稅後純益230.2億元、月減36%；累計前11月仍大賺6,907.13億元，年增約23%，穩健邁向7,000億元大關。"
+      },
+      {
+       "no": 4,
+       "title": "台灣錢淹腳目！金融AUM大增近16兆 PwC曝國銀搶挖角設家辦團隊「真相」",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694656",
+       "summary": "台灣衝刺亞洲資產管理中心，全體金融業管理資產規模已突破新台幣48.5兆元，但實務上距離國際私人銀行仍有落差。資誠聯合會計師事務所最新報告與業界第一線觀察皆指出，台灣銀行業受限法規與商業模式，仍偏重保單與基金銷售，加上逾5成家族企業缺乏治理制度，亟需透過稅制改革與專業分工，推動台灣從科技島邁向資本島。"
+      },
+      {
+       "no": 5,
+       "title": "歐洲最大資管搶下台灣第101檔！東方匯理首檔ETF 00993B今上櫃 卡位2.7兆商機",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6693845",
+       "summary": "歐洲最大資產管理機構東方匯理 (Amundi) 正式插旗台灣ETF市場，旗下首檔債券ETF「匯理A級公司債」（00993B-TW）今（15）日於櫃買中心正式掛牌上櫃。"
+      }
+     ]
+    },
+    {
+     "name": "航運",
+     "items": [
+      {
+       "no": 1,
+       "title": "5GW達成！ 港務公司邀台船舉辦綠能座談會 聚焦風電運維與工程港埠需求",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694630",
+       "summary": "該場論壇由港務公司總經理王錦榮主持，以「我國離岸風電運維、海事工程之發展現況與未來規劃分享」為主題，邀集離岸風電公協會、產業代表及海事工程業者，回顧近8年來產業與港口合作的經驗及後續運維期的相關布局與服務，更邀東方風能公司執行長陳柏霖及台船(2208-TW)環海公司副執行長林煜閔，分享離岸風電運維作業船的營運實務及海事工程面臨的需求與挑戰。"
+      },
+      {
+       "no": 2,
+       "title": "美伊再爆水雷爭議！荷姆茲海峽航運攻擊升級　全球石油供應前景惡化",
+       "date": "2026-12-14",
+       "map": "https://www.google.com/maps/search/?api=1&query=%E8%8D%B7%E5%A7%86%E8%8C%B2%E6%B5%B7%E5%B3%BD",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6692315",
+       "summary": "荷姆茲海峽水雷爭議再度引發美伊雙方激烈交鋒。美國中央司令部週日(13日)重申，該關鍵水道所有主要通行航道均已完成排雷並保持暢通，否認有船舶在國際公認航道觸雷。今年稍早，美軍已清除海峽主要航道內的水雷，未有任何船舶在公認航道觸碰水雷。"
+      },
+      {
+       "no": 3,
+       "title": "〈台股盤前要聞〉陽明：明年歐美長約價有望優於今年、SCFI連3漲、11月證交稅511億元連16紅",
+       "date": "2026-12-14",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6690976",
+       "summary": "貨櫃航商陽明(2609-TW)11日召開法說會時指出， 12月以來因歐洲線現貨價相對高，有利將簽訂的2027年長約價較今年高，而將於第一季末談判的美國線長約價，也有望較今年提升，不過，仍須留意紅海復航和新船下水仍會造成一定的供給壓力，目前通過紅海的航班已恢復至68%，使整體後市暫偏審慎看待。"
+      }
+     ]
+    },
+    {
+     "name": "Stocks",
+     "items": [
+      {
+       "no": 1,
+       "title": "今年美股漲幅剩不到4% 華爾街卻敢喊明年漲20%！來自三大底氣",
+       "date": "2026-12-16",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6693600",
+       "summary": "華爾街九大投行預估，明年底標普 500 指數平均目標價突破 8500 點，較目前仍有約 20% 上漲空間，升息週期有望告終、企業獲利成長及 AI 投資降溫，成為三大看多理由。"
+      },
+      {
+       "no": 2,
+       "title": "台股韓股領先全球！新興市場拚連3年勝美股 美國資金卻仍死守本土",
+       "date": "2026-12-16",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694711",
+       "summary": "據《彭博》報導，台股與韓股雖已回吐部分年中漲幅，今年漲幅居全球前列，MSCI 新興市場指數也可望連續第三年跑贏標普 500 指數，為 2007 年以來首見。不過，華爾街投資人幾乎沒把目光移出美國。"
+      },
+      {
+       "no": 3,
+       "title": "〈美股盤後〉道瓊重挫超780點、那指雙雙吐光今年漲幅！輝達跌破120美元 創逾一年半新低",
+       "date": "2026-12-16",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694704",
+       "summary": "美國核心生產者物價漲幅超出預期，紐約聯準銀行總裁威廉斯暗示明年仍有必要升息，加上人工智慧 (AI) 基礎建設融資疑慮未解，美股週二 (15 日) 再度開高走低，主要指數連兩日收黑，道瓊重挫逾 780 點，與那斯達克指數雙雙吐光今年以來漲幅。"
+      },
+      {
+       "no": 4,
+       "title": "甲骨文盤中飆10%！分析師：烏雲開始散去",
+       "date": "2026-12-16",
+       "map": "https://www.google.com/maps/search/?api=1&query=%E5%BE%B7%E5%B7%9E",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694770",
+       "summary": "據《CNBC》報導，甲骨文 (ORCL-US) 周二 (15 日) 盤中大漲約 10%，暫報約 109 美元。公司前一日公布強勁財報，並透露德州阿比林資料中心提前完工，帶動上季雲端營收與資本支出增加。"
+      },
+      {
+       "no": 5,
+       "title": "華爾街最悲觀！小摩砍標普500明年底目標至7700點",
+       "date": "2026-12-16",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694746",
+       "summary": "據《彭博》報導，摩根大通 (JPM-US) 策略師以金融環境趨緊、人工智慧 (AI) 投資熱潮面臨風險為由，將標普 500 指數 2027 年底目標從 8,200 點下修至 7,700 點，成為華爾街主要機構中最低的預測。"
+      }
+     ]
+    },
+    {
+     "name": "Futures",
+     "items": [
+      {
+       "no": 1,
+       "title": "〈美股早盤〉甲骨文財報點火！科技股領軍主要指數開高 Fed升息壓力仍在",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694550",
+       "summary": "美股三大指數周二(15日)同步開高，科技股領軍反彈。甲骨文(ORCL-US)上季營收與獲利雙雙優於預期，本季營收展望也高於華爾街預估，暫時緩解投資人對AI基礎設施需求放緩的疑慮。"
+      },
+      {
+       "no": 2,
+       "title": "外資翻空賣89億元 砍00406A 7.8萬張、期貨淨空單增1497口",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694536",
+       "summary": "台股今（15）日終場收36,102.06點，下跌926.11點、跌幅2.50%，守住36,000點關卡，成交金額6,019.83億元。外資昨日買超後，今日再度轉為賣超89.77億元，主要賣超00406A主動中信台灣收益78,333張、00631L元大台灣50正2 43,255張及0050元大台灣50 40,506張。"
+      },
+      {
+       "no": 3,
+       "title": "外資買了一天又跑了、投信大砍213億 三大法人賣超298.42億元",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694159",
+       "summary": "台北股市今(15)日開低走低，盤中一度下殺逾千點，盤面賣壓沉重，權值股全面走弱，台積電險守2000元，大盤指數終場下跌926.11點，收報36102.06點，跌幅2.5%，成交金額6019.83億元；三大法人合計賣超298.42億元。"
+      },
+      {
+       "no": 4,
+       "title": "〈美股早盤〉上周賣壓過後主要指數開局平淡 甲骨文財報成反彈首道考驗",
+       "date": "2026-12-14",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6693079",
+       "summary": "美股周一(14日)開盤小幅走高，展開今年最後一個完整交易周。上周市場擔心科技公司能否籌足資金支應龐大的AI投資，相關類股賣壓拖累全球股市。周一開盤後，AI股仍在漲跌之間擺盪，限制大盤反彈力道。"
+      },
+      {
+       "no": 5,
+       "title": "外資終止連6賣轉買249億元 敲進台塑化、友達 調節金融及PCB族群",
+       "date": "2026-12-14",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6693067",
+       "summary": "台股今(14)日早盤一度反彈近千點，但漲點隨後收斂，終場上漲213點。籌碼方面，外資終止連6賣，轉為買超249億元，台指期也同步回補空單3,451口，淨空單降至9.19萬口。"
+      }
+     ]
+    },
+    {
+     "name": "Rates & Bonds",
+     "items": [
+      {
+       "no": 1,
+       "title": "通膨恐到2029年才降回2%！Fed三把手：明年可能還要升息",
+       "date": "2026-12-16",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694769",
+       "summary": "紐約聯邦準備銀行總裁威廉斯(John Williams)周二(15日)表示，關稅與能源價格對通膨的衝擊終將減弱，但人工智慧(AI)熱潮帶來的漲價壓力已持續一段時間，供應鏈要追上需求還需要時間。"
+      },
+      {
+       "no": 2,
+       "title": "Fed升息壓力難消！美國11月核心PPI月增幅達預期兩倍",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694688",
+       "summary": "美國勞工統計局(BLS)周二(15日)公布，11月生產者物價指數(PPI)月減0.1%，符合道瓊調查預期，主因是汽油價格大跌15.6%。但扣除食品與能源後，核心PPI月增0.4%，是市場預估0.2%的兩倍，年增率達4.9%。"
+      },
+      {
+       "no": 3,
+       "title": "美國經濟衰退警訊升溫！美債殖利率曲線趨平、銀行股連跌、AI投資也亮紅燈",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6692389",
+       "summary": "美國經濟表面上仍維持韌性，但金融市場已浮現多項值得警惕的訊號，從美債殖利率曲線趨平、銀行股連續下挫，到燃料需求轉弱，都顯示經濟成長可能正在失去動能。隨著聯準會（Fed）升息推高借貸成本，市場開始擔憂，原本支撐美國經濟的消費支出與人工智慧（AI）投資熱潮，可能同時面臨壓力，進一步增加經濟放緩風險。"
+      },
+      {
+       "no": 4,
+       "title": "Fed不會對美股「視而不見」？Citadel：明年3月後停止升息",
+       "date": "2026-12-14",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6692676",
+       "summary": "美國聯準會（Fed）緊縮政策可能尚未走到終點。Citadel Securities 認為，近期美股回檔並不足以讓聯準會改變政策方向，反而可能有助於收緊金融環境，為累計升息4碼提供合理依據。"
+      },
+      {
+       "no": 5,
+       "title": "德銀止損退出美債殖利率曲線陡峭化交易，維持明年曲線趨陡預期",
+       "date": "2026-12-14",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6692817",
+       "summary": "BlockBeats 消息，12 月 14 日，德意志銀行策略師在報告中表示，由於美國 2 年期與 10 年期國債殖利率利差跌破該行做多利差頭寸的止損水平 3 個基點，該行已了結相關頭寸。"
+      }
+     ]
+    },
+    {
+     "name": "Currencies",
+     "items": [
+      {
+       "no": 1,
+       "title": "〈紐約匯市〉美元徘徊近一年高點 市場靜待各大央行決策",
+       "date": "2026-12-16",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694658",
+       "summary": "美元週二(15日)上漲，兌歐元匯率升至逾20個月高點，驅動亞洲貨幣跌至新低。聯準會(Fed)立場偏鷹，加上投資人擔憂AI熱潮可能出現變數、轉而尋求避險，進一步支撐美元走勢。"
+      },
+      {
+       "no": 2,
+       "title": "同享AI紅利匯率卻不同調！韓元今年跑贏新台幣與日元 南韓晶片商匯回資金是關鍵",
+       "date": "2026-12-16",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694212",
+       "summary": "在台灣、日本、南韓這三個亞洲人工智慧(AI)熱潮核心的經濟體中，今年以韓元的表現最為亮眼，策略師預期其領先優勢將延續至2027年。新台幣今年兌韓元貶值約13%，日元兌韓元也貶逾11%，而分析師看好韓元明年可守住對這兩種貨幣的大部分漲幅。"
+      },
+      {
+       "no": 3,
+       "title": "〈台幣〉股匯雙殺 貶7.8分收在33.118元續探底部支撐",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694428",
+       "summary": "台北股匯市今(15)日出現雙殺壓力，不僅加權指數續挫926點至36102點，新台幣也續探低，最低價位持續逼近33.2元，終場貶7.8分收在33.118元，成交值放大至21.52億美元。"
+      },
+      {
+       "no": 4,
+       "title": "高盛預測歐元將於2027年反彈 近期下挫符合經濟基本面",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694150",
+       "summary": "高盛策略師Michael Cahill與Stuart Jenkins等人周一(14日)發布研究報告，預估歐元將在 2027 年迎來反彈。高盛分析指出，隨著美國通膨逐步放緩及資本支出減少，可能促使聯準會(Fed)轉向貨幣寬鬆政策，進而削弱市場對美元的需求。"
+      },
+      {
+       "no": 5,
+       "title": "「拋售美國」大逆轉 華爾街集體看好美元、小摩喊出多年牛市",
+       "date": "2026-12-14",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6692534",
+       "summary": "一年前，「拋售美國」交易席捲全球，美元霸權瀕臨終結的警告四起。如今，AI熱潮與高利率推動美元創下近兩年最大波段漲幅，華爾街多家投行看好漲勢延續至2027年，摩根大通銀行(JPM-US) 更認為，美元可能已步入長達數年的牛市 美元剛走出近兩年來最大一波漲勢，上周更一度升至2025年4月以來最高水準。"
+      }
+     ]
+    },
+    {
+     "name": "Commodities",
+     "items": [
+      {
+       "no": 1,
+       "title": "〈貴金屬盤後〉黃金獲逢低買盤支撐上漲 升息疑慮縈繞不散",
+       "date": "2026-12-16",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694318",
+       "summary": "黃金周二(15日)上漲，受逢低買盤與美元走弱支撐。不過，美國11月生產者物價報告顯示服務價格上漲，投資人仍預期聯準會(Fed)明年將進一步升息。American Gold Exchange市場分析師Jim Wyckoff說：「期貨市場的空頭回補支撐金價，市場上似乎也有逢低買盤。」"
+      },
+      {
+       "no": 2,
+       "title": "全球第二大銅生產國出手！剛果暫時禁止45家銅生產商出口銅產品",
+       "date": "2026-12-16",
+       "map": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E5%8A%A0%E4%B8%B9%E5%8A%A0%E7%9C%81",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694782",
+       "summary": "剛果限制銅出口消息傳出後，國際銅價盤中急拉，紐約期銅漲幅擴大至 0.55%，倫敦期銅則自一年低點反彈。上加丹加省 (Haut-Katanga) 海關於 12 月 10 日發布通知，要求相關貨物留置於海關設施，直至業者向省政府提交燃料使用證明文件，才可放行。"
+      },
+      {
+       "no": 3,
+       "title": "澳洲央行近30年首度賣金！平均每盎司賣4,140美元 所得轉配美元等外幣",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6693575",
+       "summary": "澳洲央行(RBA)官員表示，近幾個月出售約36公噸黃金，相當於原有部位將近一半，是近30年來首度出售黃金。這批黃金從9月底開始出售，平均售價為每盎司4140美元，本月稍早交割，約72億澳幣(約46億美元)的所得已分配至其餘外幣資產。"
+      },
+      {
+       "no": 4,
+       "title": "印度要買更多糖？免稅進口鬆綁 國際原糖期貨盤中急漲4.8%",
+       "date": "2026-12-14",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6693212",
+       "summary": "據《彭博》報導，印度放寬原糖免關稅進口規定，帶動國際原糖期貨周一(14日)盤中一度大漲4.8%，最活躍合約觸及每磅18.41美分，創兩個多月來最大盤中漲幅。印度是全球主要食糖消費國之一，聖嬰現象帶來的乾旱衝擊收成，市場預期，印度將擴大海外採購，以彌補國內供應缺口。"
+      },
+      {
+       "no": 5,
+       "title": "韓國央行睽違13年重啟購金 首次買入350公斤國產實物黃金",
+       "date": "2026-12-14",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6693220",
+       "summary": "全球央行持續調整黃金儲備之際，韓國央行也重新啟動實物黃金購買。時隔13年，韓國央行首次從本土供應商手中購入黃金，並計劃將這一採購機制常態化，以拓寬黃金儲備來源、提高黃金在外匯儲備中的配置比例。"
+      }
+     ]
+    },
+    {
+     "name": "Sectors",
+     "items": [
+      {
+       "no": 1,
+       "title": "特斯拉股價走揚 FSD獲准進軍歐洲市場",
+       "date": "2026-12-16",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694775",
+       "summary": "《MarketWatch》報導，特斯拉(Tesla)(TSLA-US)股價週二(15日)上漲，因歐盟投票批准在歐洲使用其輔助駕駛軟體，這項進展有望為這家電動車公司帶來更多獲利。"
+      },
+      {
+       "no": 2,
+       "title": "專利到期恐吃掉50億美元營收！輝瑞明年獲利展望低於預期",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694706",
+       "summary": "即使新上市及透過併購取得的產品銷售可望成長約兩成，仍難填補缺口。輝瑞預估，2027年調整後每股盈餘為2.70至2.90美元，連區間上緣都低於LSEG調查的市場預期2.95美元。"
+      },
+      {
+       "no": 3,
+       "title": "致伸與美律董事會通過股份交換深化聲學合作 換股比例1比1.35明年1月底前完成交易",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694677",
+       "summary": "致伸(4915-TW)與美律(2439-TW)於15日分別召開董事會，決議通過透過股份交換方式成為策略合作夥伴，雙方將以增發新股方式受讓對方增資發行之新股。此次策略結盟旨在深化雙方技術合作，攜手開拓影音多感知與Edge AI領域的新成長動能。"
+      },
+      {
+       "no": 4,
+       "title": "搶灘2031年綠電併網商機！風電3-3期選商揭榜 大肚一號、渢妙三號過關",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694533",
+       "summary": "經濟部今 (15) 日正式公告離岸風電區塊開發第 3 期（3-3 期）選商結果，共有大肚一號風力發電股份有限公司籌備處與渢妙三號風力發電股份有限公司籌備處 2 案提出申請並全數過關。"
+      },
+      {
+       "no": 5,
+       "title": "AI算力狂潮奪走晶片產能 全球電腦、手機、遊戲主機迎十年最大漲價潮",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694061",
+       "summary": "隨著全球人工智慧(AI)資料中心建設熱潮持續升溫，晶片產業的資源分配正發生顯著傾斜。各大晶片製造商將大量產能優先撥給 AI 伺服器所需的先進晶片，致使傳統記憶體(DRAM)晶片供給嚴重收緊，成本壓力沿著供應鏈迅速傳導至終端整機，引發全球電腦、智慧型手機、遊戲主機與汽車產品的大幅漲價。"
+      }
+     ]
+    },
+    {
+     "name": "Energy",
+     "items": [
+      {
+       "no": 1,
+       "title": "油價逼近3個月低點 台塑化Q4避險未實現損失約504萬美元",
+       "date": "2026-12-15",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6694701",
+       "summary": "今(15)日布蘭特原油期貨報每桶來到83.5美元，油價從今(2026)年10、11月後持續回檔，布蘭特原油期貨(BRENT)近期徘徊在近3個多月來低點。與油價高度相關的台塑化(6505-TW)今(15)日公告，因能源類衍生性商品個別契約，產生未實現損失約美元504萬元(約合台幣1.66億元)。"
+      },
+      {
+       "no": 2,
+       "title": "〈能源盤後〉胡塞攻擊推升風險溢價！原油小漲0.4% 布油守住84美元",
+       "date": "2026-12-15",
+       "map": "https://www.google.com/maps/search/?api=1&query=%E8%8D%B7%E5%A7%86%E8%8C%B2%E6%B5%B7%E5%B3%BD",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6693294",
+       "summary": "國際油價周一(14日)收盤小漲，葉門胡塞武裝攻擊沙烏地阿拉伯目標、荷姆茲海峽油輪遇襲，重新推升供應中斷疑慮，抵銷以色列與美國政治發展帶來的降溫希望。Brent與WTI盤中一度漲逾1%，但收盤幾乎吐回漲幅，仍徘徊在8月以來低點附近，市場定價重心轉向2027年供應過剩、需求成長放緩與貨幣緊縮壓力。"
+      },
+      {
+       "no": 3,
+       "title": "三座園區爭取小型核電廠？ 國科會：目前技術未成熟、尚無廠商反應缺電問題",
+       "date": "2026-12-14",
+       "map": "",
+       "source_name": "鉅亨網",
+       "url": "https://news.cnyes.com/news/id/6693152",
+       "summary": "核電重啟公投在上(11)月底舉行，近期包括台積電(2330-TW)創辦人張忠謀也示警台灣缺電問題。國科會主委吳誠文今(14)日於立法院備詢時表示，目前國內三座科學園區廠商並無反應缺電，政府也與產業密切聯繫，並已超過10年或是更長期的用電需求納入規劃中，依目前掌握的產業建廠需求持續檢討。"
+      }
+     ]
+    }
+   ],
+   "warnings": [],
+   "day": "2026-12-16"
+  },
+  {
    "title": "近3日重大股票、期貨新聞整理（2026-12-13 至 2026-12-15）",
    "compiled": "2026-12-15 07:09（臺灣時間）",
    "sort_note": "各類別依新聞日期由近到遠排列，同日者以發布時間較晚者在前；所有新聞皆來自鉅亨網並已開啟原文核對發布時間。",
@@ -32930,10 +33454,14 @@
     "Source": "OGE 278-T 2026-11-01（11/9 OGE核可、11/19公開）；Quiver/X彙整"
    }
   ],
-  "md": "# 名人持股與貼文整理（2026-12-15）\n\n整理時間：2026-12-15 07:14（台北）。貼文範圍：2026-12-14 07:00 至 12-15 07:14（台北時間）。今天直接查 **OGE 官方 API**（oge_import.py：NONE_PENDING），**最新 OGE 申報 docDate 仍為 2026-11-19**，沒有更新的申報，所有申報均已合併。SEC EDGAR（Musk CIK 1494730 申報列表，今天直接讀取 EDGAR 網頁成功；最新個人申報仍是 8/13 的 SPCX Schedule 13G，最新 Form 4 為 6/17）**沒有新的個人申報**。\n**注意**：政府申報只揭露「交易」或「金額級距」，網紅的持股是本人在貼文中的說法，都不是即時的完整持股。以下內容不構成投資建議。\n\n## 近期賣出\n### Trump（OGE 278-T，11/1 申報、11/19 公開，9 月交易；股數未揭露，金額為申報級距）\n- **GOVT（iShares U.S. Treasury Bond ETF）｜2026/9/23 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **XLC（State Street Communication Services Select Sector SPDR ETF）｜2026/9/10 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **IGOV（iShares International Treasury Bond ETF）｜2026/9/23 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **STZ（Constellation Brands）｜2026/9/23 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **NKE（Nike Class B）｜2026/9/23 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **CMCSA（Comcast）｜2026/9/23 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **FIS（Fidelity National Information Services）｜2026/9/23 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **HD（Home Depot）｜2026/9/23 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- 以上 8 筆為今天由 [OGE 278-T（11/1 申報、11/9 OGE 核可、11/19 公開）](https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf) 匯入（掃描檔文字辨識，日期 OCR「9/2312026」判讀為 9/23/2026、「9110/2026」判讀為 9/10/2026；市政債賣出不列入）。同一申報中最大筆買進為 **VIG $5,000,001–$25,000,000（9/23）**；另有 GME（GameStop）小額買進 $1,001–$15,000（Quiver／X 彙整 11/19 報導，PDF 中確有 GAMESTOP CORP 項目）。\n\n### Trump（前一份 OGE 278-T，9/17 簽署、10/8 公開，8 月交易；股數未揭露，金額為申報級距）\n- **NVDA（NVIDIA）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **BSV（Vanguard Short-Term Bond Index ETF）｜2026/8/10 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **FCOM（Fidelity MSCI Communication Services Index ETF）｜2026/8/10 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **VIG（Vanguard Dividend Appreciation Index ETF）｜2026/8/10 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **BWX（SPDR Bloomberg International Treasury Bond ETF）｜2026/8/10 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **IAU（iShares Gold Trust）｜2026/8月（日期辨識不清） 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **IWB（iShares Russell 1000 ETF）｜2026/8/17 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **AMD（Advanced Micro Devices）｜2026/8/21 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **CHD（Church & Dwight）｜2026/8/21 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **MOD（Modine Manufacturing）｜2026/8月（日期辨識不清） 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **AVGO（Broadcom）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **MCHP（Microchip Technology）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **FTNT（Fortinet）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **BA（Boeing）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **LII（Lennox International）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **HD（Home Depot）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **ZTS（Zoetis）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **TMUS（T-Mobile US）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **DDOG（Datadog）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **CDW（CDW（原檔辨識為 COW CORP））｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **TDG（TransDigm Group）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **DELL（Dell Technologies）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **PANW（Palo Alto Networks）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **KMB（Kimberly-Clark）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- 以上 24 筆 Trump 賣出中，NVDA、BSV、FCOM、VIG 4 筆原本就有（已用官方 PDF 再確認），其餘 20 筆為 11/15 起直接讀取 [OGE 官方 278-T PDF](https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf) 匯入（掃描檔文字辨識，日期不清者已標註）。\n- **個股小額賣出（Flowers Foods、Under Armour、LKQ、Broadcom、Take-Two 等）｜2026/8/28–8/31｜股數：未揭露｜金額：各 $1,001–$15,000 或 $15,001–$50,000**\n- 另有多筆市政債賣出（例如 Texas Transportation Commission、Delaware Valley PA 等，8/25–8/26，各 $1,000,001–$5,000,000），不是股票。\n- 來源：[OGE 278-T](https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/%24FILE/Donald-J-Trump.09.17.2026-278T.pdf)（PDF 為掃描檔，日期以文字辨識結果與 X 新聞彙整交叉核對）。12/15 再查 OGE（11/20 起每日查） 官方 JSON API：Trump 278 申報共 24 筆，**最新 docDate 為 2026-11-19**（上方 9 月交易申報），已匯入。查 X 新聞彙整與 Quiver 報導，**沒有比 OGE 更新的 Trump 交易**（無「尚待 OGE 官方確認」項目）。\n\n### Musk（SEC Form 4）\n- **SPCX（SpaceX A 股）｜2026/4/2 賣出（代碼 S）｜11,390 股｜約 $1,199,572（每股 $105.318）**（[Form 4，6/17 申報](https://www.sec.gov/Archives/edgar/data/1494730/000162828026044069/wk-form4_1781740812.xml)）\n- **TSLA｜2026/6/16 交付股票代扣稅（代碼 F，不是公開市場賣出）｜17,531,857 股｜約 $70.9 億（每股 $404.66）**（[Form 4，6/17 申報](https://www.sec.gov/Archives/edgar/data/1494730/000110465926075213/tm2618092-2_4seq1.xml)）\n- 12/15 直接查 SEC EDGAR（Musk CIK 1494730 公司申報列表），到今天**沒有新的 Form 4**（最新 Form 4 仍是 6/17，最新個人申報仍是 8/13 SPCX 13G）。11/25 宣布的「每個 Trump Account 捐 1 股 SpaceX」為贈與承諾，**不是賣出**，也尚無申報；12/7 06:36（台北）Musk [貼文](https://x.com/elonmusk/status/2129706654359036267)稱希望約一週內發出第一批 SpaceX 股份。\n\n### Serenity（@aleabitoreddit，本人貼文，無監管申報）\n- **AAOI｜2026/11/7 為節稅賣出一部分｜股數：未揭露｜金額：未揭露（本人稱實現數百萬美元虧損，仍做多）**\n- 11/19–12/15 沒有新的賣出說法（12/14 18:21（台北）[回覆](https://x.com/aleabitoreddit/status/2132420703303745809)批評 $AAOI 管理層的資本運用與融資方式，**未說本人賣出或買進**）；更早（12/7 22:16（台北）[貼文](https://x.com/aleabitoreddit/status/2129943157307793810)以「賽局預測」談砷化鎵（GaAs）基板，稱像 $GOOGL 這類雲端巨頭可能以產能協議買斷全球多數 GaAs 基板，**未說本人賣出或買進**；11/18 [回覆](https://x.com/aleabitoreddit/status/2123141884034134132)稱不會告訴別人何時賣出）。\n\n### @SerenityRSH\n- 查詢區間內**沒有新貼文**。\n\n## 最近三日貼文摘要\n### @realDonaldTrump\n- 查詢區間內（12/14 07:00 至 12/15 07:14 台北）**沒有新貼文**（X 搜尋 0 筆），沒有談自己持股或賣出。\n\n### @elonmusk\n- 區間內取得 25 則（含轉發，已達上限，可能被截斷），12/14 23:19 至 12/15 06:49（台北）：Starship 下一次飛行將嘗試同時回收助推器與船體（[貼文](https://x.com/elonmusk/status/2132602904376680898)）、轉發 Starship Flight 16 最快 12/20 發射、Starlink Mini 2 開始出貨、xAI 稱 1.7T 模型（未發布）優於 2.5T（[回覆](https://x.com/elonmusk/status/2132511126512431471)）、中國新增電力以太陽能為主等。**沒有談自己賣股或買股。**\n\n### @aleabitoreddit（Serenity）\n- 區間內 7 則：批評 $AAOI 管理層資本運用與融資（[回覆](https://x.com/aleabitoreddit/status/2132420703303745809)）；稱 $AXTI 約 14 倍年化 Q4 盈餘、GaAs 基板可能再放量（[回覆](https://x.com/aleabitoreddit/status/2132417008864305483)）；看好 $SIVE 雷射超級週期；$RKLB 拿下 $VSAT $5.91 億 Flatellite 訂單（[貼文](https://x.com/aleabitoreddit/status/2132475146422391275)）；談 OpenAI 下游受惠者、$AGLT、$IAM。**沒有說明本人買賣或股數。**\n\n### @SerenityRSH\n- 查詢區間內**沒有新貼文**。\n\n## 持股增減\n- **Trump**：OGE 官方 API 今天沒有新 278 申報（最新 docDate 2026-11-19）。追蹤網站（[SlushFund](https://slushfund.net/president) 統計仍只到 9/8 簽署的申報；Tracking Trump 最新列 11/1 申報），網路搜尋也**沒有比 OGE 更新的 Trump 賣出**，故今天沒有「尚待 OGE 官方確認」項目。\n- **Musk**：SEC EDGAR（CIK 1494730）最新個人申報仍是 8/13 的 SPCX 13G、最新 Form 4 為 6/17。**今天沒有新增個人賣出申報。**\n- **Serenity**：**沒有新的加減碼說法**（12/14 貼文談 $AAOI、$AXTI、$SIVE、$RKLB，未提本人買賣；12/12 貼文未提買賣）。\n\n## 最近三日新聞\n- **12/14（一）SpaceX（SPCX）收 $146.95（+1.51%）**，區間 $143.79–$148.83，成交量約 1.09 億股；盤後 $145.98（−0.66%）（[StockAnalysis](https://stockanalysis.com/stocks/spcx/)）。\n- **SpaceX 12/14 宣布 Starship Flight 16 最快 12/20（日）發射**（待監管核准），助推器主引擎提早約 1 秒關閉，以改善 Flight 15 回收失敗問題（[Ars Technica 12/14](https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/)）；Musk 稱下次將嘗試同時接住助推器與船體。\n- **Trump Media（DJT）股東據報通過與核融合能源公司合併**（[Reuters 12/14](https://www.reuters.com/legal/government/trump-media-shareholders-approve-fusion-energy-merger-sources-say-2026-12-14/)，標題所述，細節以原文為準）；Trump 持有 DJT 約 1.1475 億股（OGE 278e 年度申報）。\n- 12/11 SPCX 收 $144.76（+3.98%），SpaceX 與 Tesla 合併談判破局（[Motley Fool 12/11](https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/)）。\n- 12/8 收盤後 180 天標準禁售期到期，最多約 7.976 億股可出售（第三方估計）；Musk 持股另有鎖定至 2027 年 6 月。\n\n## SPCX 近三日新聞\nSPCX 是 **SpaceX 本身的普通股**，2026/6/12 在 Nasdaq 掛牌，**不是 ETF**。\n- **12/14 收 $146.95（+1.51%）**，市值約 $2.00 兆；52 週區間 $104.83–$225.64；分析師平均目標價 $252.42（[StockAnalysis](https://stockanalysis.com/stocks/spcx/)）。\n- **催化劑**：Starship Flight 16 最快 12/20 發射（[Ars Technica](https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/)）；Starlink Mini 2 開始對美國客戶出貨（Musk 轉發）；Jefferies 買進評級、目標價 $210（[TIKR 12/13](https://www.tikr.com/blog/jefferies-rates-spacex-a-buy-with-a-210-target-is-spacexs-selloff-overdone)）。\n- **內部人申報**：12/11 Form 4 財務長 Bret Johnsen 家族信託 12/10 無對價贈與 7,401 股（非賣出；[StockTitan](https://www.stocktitan.net/sec-filings/SPCX/form-4.html)）。Musk 本人無新申報。\n- **風險**：解禁賣壓（12/8 禁售期到期）、AI 類股回檔、Starship 時程。\n\n## #分析 Trump 貼文及財務揭露細節\n- **貼文面**：X 帳號區間內沒有新發文。\n- **揭露面**：OGE 最新仍是 11/19 公開的 9 月 278-T，今天無新申報；追蹤網站無新申報。\n- **風險點**：10 月交易依 45 天規定約 12 月中前後申報，屆時近期賣出可能大幅更新。\n\n## #分析 @aleabitoreddit 貼文及財務揭露細節\n- **貼文面**：7 則，談光通訊（$AAOI、$SIVE）、GaAs 基板（$AXTI）、$RKLB 訂單與 OpenAI 下游受惠者，未說買賣；對 $AAOI 管理層語氣轉為批評。\n- **揭露面**：**沒有任何監管申報**，持股全部來自本人貼文，無法查證。\n- **風險點**：光通訊與記憶體集中部位波動大；AI 類股回檔。\n\n## #分析 @elonmusk 貼文及財務揭露細節\n- **貼文面**：多為轉發與短回覆（Starship、Starlink、xAI 模型）；未談個人賣股、解禁。\n- **揭露面**：今天查 SEC EDGAR 沒有新的個人申報；最近一筆真正賣出是 4/2 的 11,390 股 SPCX（約 $120 萬）。\n- **風險點**：解禁供給；贈股（Trump Account）若執行可能需申報（Form 4／Form 5）。\n\n## 資料缺口\n- 12/15：OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 申報列表無新 Musk 個人申報（最新 Form 4 6/17）；X 查詢（12/14 07:00 起）Trump、SerenityRSH 無貼文，Musk 25 則（達上限，可能截斷）、Serenity 7 則（部分只見開頭文字）；網路搜尋（Veridion OGE 快照 12/14：最新 OGE 收件 11/5）未見比 OGE 更新的 Trump 賣出；未直接開 Quiver／Capitol Trades；Trump Media 合併僅見 Reuters 標題。\n- 12/14：OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 申報列表無新 Musk 個人申報；X 查詢（12/13 07:00 起）Trump、aleabitoreddit、SerenityRSH 無貼文，Musk 25 則（達上限，可能截斷）；網路搜尋（Veridion OGE 快照 12/13：最新 OGE 收件 11/5、公開 11/19；SlushFund、Tracking Trump）未見比 OGE 更新的 Trump 賣出；未直接開 Quiver／Capitol Trades；SPCX 12/9、12/10 收盤價未取得。\n- 12/13：OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 申報列表無新 Musk 個人申報；X 查詢（12/12 07:00 起）Trump、SerenityRSH 無貼文，Musk 25 則（可能被 25 則上限截斷）、Serenity 4 則；網路搜尋（Veridion、SlushFund、Tracking Trump 等）未見比 OGE 11/19 公開更新的 Trump 賣出；未直接開 Quiver／Capitol Trades；SPCX 12/11 後為週末，最新收盤仍為 12/11 $144.76，12/9、12/10 收盤價未取得。\n- 12/12：OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 申報列表無新 Musk 個人申報；X 查詢（12/11 07:00 起）Trump、SerenityRSH 無貼文，Musk 25 則（可能被 25 則上限截斷，更早貼文未涵蓋）、Serenity 2 則；網路搜尋未見比 OGE 更新的 Trump 賣出；未直接開 Quiver／Capitol Trades；SPCX 12/9、12/10 收盤資料未取得。\n- 12/11：OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 申報列表最新 Musk Form 4 仍為 6/17、無新個人申報；X 查詢（12/10 07:15 起）Trump、SerenityRSH 無貼文，Musk 22 則、Serenity 7 則（部分只見開頭文字）；網路搜尋未見比 OGE 更新的 Trump 賣出；未直接開 Quiver／Capitol Trades；SPCX 12/10 收盤資料未取得（僅盤前報導）。\n- 12/10：OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 公司申報列表無新 Musk 申報；X 查詢（自 12/9 07:20 台北起）Trump、SerenityRSH 無貼文；Musk 取得 16 則、Serenity 9 則（部分只見開頭文字）；未直接開 Quiver／Capitol Trades，網路搜尋未見比 OGE 更新的 Trump 賣出；SPCX 12/9 收盤資料未取得。\n- 12/9：X 讀取服務對 @realDonaldTrump 查詢失敗（非額度問題），Trump 貼文本日未能確認；OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 公司申報列表無新 Musk 申報；網路搜尋（Veridion、SlushFund 等）未見比 OGE 更新的 Trump 賣出。\n- Trump 只查 X 帳號，Truth Social 沒有直接查。278-T PDF 為掃描檔，賣出日期／金額為文字辨識結果。\n",
-  "report": "holdings_report_20261215.md"
+  "md": "# 名人持股與貼文整理（2026-12-16）\n\n整理時間：2026-12-16 07:20（台北）。貼文範圍：2026-12-15 07:00 至 12-16 07:20（台北時間）。今天直接查 **OGE 官方 API**（oge_import.py：NONE_PENDING），**最新 OGE 申報 docDate 仍為 2026-11-19**，沒有更新的申報，所有申報均已合併。SEC EDGAR（Musk CIK 1494730 申報列表，今天直接讀取 EDGAR 網頁成功；最新個人申報仍是 8/13 的 SPCX Schedule 13G，最新 Form 4 為 6/17）**沒有新的個人申報**。\n**注意**：政府申報只揭露「交易」或「金額級距」，網紅的持股是本人在貼文中的說法，都不是即時的完整持股。以下內容不構成投資建議。\n\n## 近期賣出\n### Trump（OGE 278-T，11/1 申報、11/19 公開，9 月交易；股數未揭露，金額為申報級距）\n- **GOVT（iShares U.S. Treasury Bond ETF）｜2026/9/23 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **XLC（State Street Communication Services Select Sector SPDR ETF）｜2026/9/10 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **IGOV（iShares International Treasury Bond ETF）｜2026/9/23 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **STZ（Constellation Brands）｜2026/9/23 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **NKE（Nike Class B）｜2026/9/23 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **CMCSA（Comcast）｜2026/9/23 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **FIS（Fidelity National Information Services）｜2026/9/23 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **HD（Home Depot）｜2026/9/23 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- 以上 8 筆為今天由 [OGE 278-T（11/1 申報、11/9 OGE 核可、11/19 公開）](https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf) 匯入（掃描檔文字辨識，日期 OCR「9/2312026」判讀為 9/23/2026、「9110/2026」判讀為 9/10/2026；市政債賣出不列入）。同一申報中最大筆買進為 **VIG $5,000,001–$25,000,000（9/23）**；另有 GME（GameStop）小額買進 $1,001–$15,000（Quiver／X 彙整 11/19 報導，PDF 中確有 GAMESTOP CORP 項目）。\n\n### Trump（前一份 OGE 278-T，9/17 簽署、10/8 公開，8 月交易；股數未揭露，金額為申報級距）\n- **NVDA（NVIDIA）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **BSV（Vanguard Short-Term Bond Index ETF）｜2026/8/10 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **FCOM（Fidelity MSCI Communication Services Index ETF）｜2026/8/10 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **VIG（Vanguard Dividend Appreciation Index ETF）｜2026/8/10 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **BWX（SPDR Bloomberg International Treasury Bond ETF）｜2026/8/10 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **IAU（iShares Gold Trust）｜2026/8月（日期辨識不清） 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **IWB（iShares Russell 1000 ETF）｜2026/8/17 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **AMD（Advanced Micro Devices）｜2026/8/21 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **CHD（Church & Dwight）｜2026/8/21 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **MOD（Modine Manufacturing）｜2026/8月（日期辨識不清） 賣出｜股數：未揭露｜金額：$1,000,001–$5,000,000**\n- **AVGO（Broadcom）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **MCHP（Microchip Technology）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **FTNT（Fortinet）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **BA（Boeing）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **LII（Lennox International）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **HD（Home Depot）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **ZTS（Zoetis）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **TMUS（T-Mobile US）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **DDOG（Datadog）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **CDW（CDW（原檔辨識為 COW CORP））｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **TDG（TransDigm Group）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **DELL（Dell Technologies）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **PANW（Palo Alto Networks）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- **KMB（Kimberly-Clark）｜2026/8/21 賣出｜股數：未揭露｜金額：$500,001–$1,000,000**\n- 以上 24 筆 Trump 賣出中，NVDA、BSV、FCOM、VIG 4 筆原本就有（已用官方 PDF 再確認），其餘 20 筆為 11/15 起直接讀取 [OGE 官方 278-T PDF](https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf) 匯入（掃描檔文字辨識，日期不清者已標註）。\n- **個股小額賣出（Flowers Foods、Under Armour、LKQ、Broadcom、Take-Two 等）｜2026/8/28–8/31｜股數：未揭露｜金額：各 $1,001–$15,000 或 $15,001–$50,000**\n- 另有多筆市政債賣出（例如 Texas Transportation Commission、Delaware Valley PA 等，8/25–8/26，各 $1,000,001–$5,000,000），不是股票。\n- 來源：[OGE 278-T](https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/%24FILE/Donald-J-Trump.09.17.2026-278T.pdf)（PDF 為掃描檔，日期以文字辨識結果與 X 新聞彙整交叉核對）。12/16 再查 OGE（11/20 起每日查） 官方 JSON API：Trump 278 申報共 24 筆，**最新 docDate 為 2026-11-19**（上方 9 月交易申報），已匯入。查 X 新聞彙整與 Quiver 報導，**沒有比 OGE 更新的 Trump 交易**（無「尚待 OGE 官方確認」項目）。\n\n### Musk（SEC Form 4）\n- **SPCX（SpaceX A 股）｜2026/4/2 賣出（代碼 S）｜11,390 股｜約 $1,199,572（每股 $105.318）**（[Form 4，6/17 申報](https://www.sec.gov/Archives/edgar/data/1494730/000162828026044069/wk-form4_1781740812.xml)）\n- **TSLA｜2026/6/16 交付股票代扣稅（代碼 F，不是公開市場賣出）｜17,531,857 股｜約 $70.9 億（每股 $404.66）**（[Form 4，6/17 申報](https://www.sec.gov/Archives/edgar/data/1494730/000110465926075213/tm2618092-2_4seq1.xml)）\n- 12/16 直接查 SEC EDGAR（Musk CIK 1494730 公司申報列表），到今天**沒有新的 Form 4**（最新 Form 4 仍是 6/17，最新個人申報仍是 8/13 SPCX 13G）。11/25 宣布的「每個 Trump Account 捐 1 股 SpaceX」為贈與承諾，**不是賣出**，也尚無申報；12/16 06:59（台北）Musk 再[貼文](https://x.com/elonmusk/status/2132973758302548014)稱希望**本週**開始向美國兒童發放 SpaceX 股份（贈與，非賣出）。\n\n### Serenity（@aleabitoreddit，本人貼文，無監管申報）\n- **AAOI｜2026/11/7 為節稅賣出一部分｜股數：未揭露｜金額：未揭露（本人稱實現數百萬美元虧損，仍做多）**\n- 11/19–12/16 沒有新的賣出說法（12/15 07:00 起無新貼文）（12/14 18:21（台北）[回覆](https://x.com/aleabitoreddit/status/2132420703303745809)批評 $AAOI 管理層的資本運用與融資方式，**未說本人賣出或買進**）；更早（12/7 22:16（台北）[貼文](https://x.com/aleabitoreddit/status/2129943157307793810)以「賽局預測」談砷化鎵（GaAs）基板，稱像 $GOOGL 這類雲端巨頭可能以產能協議買斷全球多數 GaAs 基板，**未說本人賣出或買進**；11/18 [回覆](https://x.com/aleabitoreddit/status/2123141884034134132)稱不會告訴別人何時賣出）。\n\n### @SerenityRSH\n- 查詢區間內**沒有新貼文**。\n\n## 最近三日貼文摘要\n### @realDonaldTrump\n- 查詢區間內（12/15 07:00 至 12/16 07:20 台北）**沒有新貼文**（X 搜尋 0 筆），沒有談自己持股或賣出。\n\n### @elonmusk\n- 區間內取得 25 則（含轉發，已達上限，可能被截斷），12/16 04:25 至 07:16（台北）：稱希望本週開始向美國兒童發放 SpaceX 股份、呼籲盡快登記（[貼文](https://x.com/elonmusk/status/2132973758302548014)）、「讓孩子擁有未來的股份很重要」（[貼文](https://x.com/elonmusk/status/2132974736019964273)）、中國太陽能發電 3–4 年內將超過燃煤（[貼文](https://x.com/elonmusk/status/2132945397379375451)）、發電量是工業實力的指標、Grok 機器人升級等。**沒有談自己賣股或買股。**\n\n### @aleabitoreddit（Serenity）\n- 查詢區間內**沒有新貼文**（X 搜尋 0 筆）。\n\n### @SerenityRSH\n- 查詢區間內**沒有新貼文**。\n\n## 持股增減\n- **Trump**：OGE 官方 API 今天沒有新 278 申報（最新 docDate 2026-11-19）。追蹤網站（[SlushFund](https://slushfund.net/president) 統計仍只到 9/8 簽署的申報；Tracking Trump 最新列 11/1 申報），網路搜尋也**沒有比 OGE 更新的 Trump 賣出**，故今天沒有「尚待 OGE 官方確認」項目。\n- **Musk**：SEC EDGAR（CIK 1494730）最新個人申報仍是 8/13 的 SPCX 13G、最新 Form 4 為 6/17。**今天沒有新增個人賣出申報。**\n- **Serenity**：**沒有新的加減碼說法**（12/15 07:00 起無新貼文；12/14 貼文談 $AAOI、$AXTI、$SIVE、$RKLB，未提本人買賣）。\n\n## 最近三日新聞\n- **12/15（二）SpaceX（SPCX）收 $149.25（+1.56%）**，區間 $145.81–$150.38，成交量約 1.05 億股（[StockQuote](https://www.stockquote.io/stocks/SPCX/history)）；12/14 為連續第五天上漲、創 10/27 以來最高收盤（[FinanceFeeds 12/15](https://financefeeds.com/spacex-spcx-stock-147-tuesday-five-straight-gains-before-starship-flight-16-bull-159-bear-135/)）。\n- **12/14（一）SpaceX（SPCX）收 $146.95（+1.51%）**，區間 $143.79–$148.83，成交量約 1.09 億股；盤後 $145.98（−0.66%）（[StockAnalysis](https://stockanalysis.com/stocks/spcx/)）。\n- **SpaceX 12/14 宣布 Starship Flight 16 最快 12/20（日）發射**（待監管核准），助推器主引擎提早約 1 秒關閉，以改善 Flight 15 回收失敗問題（[Ars Technica 12/14](https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/)）；Musk 稱下次將嘗試同時接住助推器與船體。\n- **Trump Media（DJT）股東據報通過與核融合能源公司合併**（[Reuters 12/14](https://www.reuters.com/legal/government/trump-media-shareholders-approve-fusion-energy-merger-sources-say-2026-12-14/)，標題所述，細節以原文為準）；Trump 持有 DJT 約 1.1475 億股（OGE 278e 年度申報）。\n- 12/11 SPCX 收 $144.76（+3.98%），SpaceX 與 Tesla 合併談判破局（[Motley Fool 12/11](https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/)）。\n- 12/8 收盤後 180 天標準禁售期到期，最多約 7.976 億股可出售（第三方估計）；Musk 持股另有鎖定至 2027 年 6 月。\n\n## SPCX 近三日新聞\nSPCX 是 **SpaceX 本身的普通股**，2026/6/12 在 Nasdaq 掛牌，**不是 ETF**。\n- **12/15 收 $149.25（+1.56%）**，連續第六天上漲（[StockQuote](https://www.stockquote.io/stocks/SPCX/history)）。12/14 收 $146.95（+1.51%），市值約 $2.00 兆；52 週區間 $104.83–$225.64；分析師平均目標價 $252.42（[StockAnalysis](https://stockanalysis.com/stocks/spcx/)）。\n- **催化劑**：Starship Flight 16 最快 12/20 發射（[Ars Technica](https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/)）；Starlink Mini 2 開始對美國客戶出貨（Musk 轉發）；Jefferies 買進評級、目標價 $210（[TIKR 12/13](https://www.tikr.com/blog/jefferies-rates-spacex-a-buy-with-a-210-target-is-spacexs-selloff-overdone)）。\n- **內部人申報**：12/11 Form 4 財務長 Bret Johnsen 家族信託 12/10 無對價贈與 7,401 股（非賣出；[StockTitan](https://www.stocktitan.net/sec-filings/SPCX/form-4.html)）。Musk 本人無新申報。\n- **風險**：解禁賣壓（12/8 禁售期到期）、AI 類股回檔、Starship 時程。\n\n## #分析 Trump 貼文及財務揭露細節\n- **貼文面**：X 帳號區間內沒有新發文。\n- **揭露面**：OGE 最新仍是 11/19 公開的 9 月 278-T，今天無新申報；追蹤網站無新申報。\n- **風險點**：10 月交易依 45 天規定約 12 月中前後申報，屆時近期賣出可能大幅更新。\n\n## #分析 @aleabitoreddit 貼文及財務揭露細節\n- **貼文面**：12/15 07:00 起沒有新貼文；前一日 7 則談光通訊（$AAOI、$SIVE）、GaAs 基板（$AXTI）、$RKLB 訂單，未說買賣。\n- **揭露面**：**沒有任何監管申報**，持股全部來自本人貼文，無法查證。\n- **風險點**：光通訊與記憶體集中部位波動大；AI 類股回檔。\n\n## #分析 @elonmusk 貼文及財務揭露細節\n- **貼文面**：多為轉發與短回覆；重申本週開始向美國兒童發放 SpaceX 股份（贈與）；未談個人賣股、解禁。\n- **揭露面**：今天查 SEC EDGAR 沒有新的個人申報；最近一筆真正賣出是 4/2 的 11,390 股 SPCX（約 $120 萬）。\n- **風險點**：解禁供給；贈股（Trump Account）若執行可能需申報（Form 4／Form 5）。\n\n## 資料缺口\n- 12/16：OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 申報列表無新 Musk 個人申報（最新 Form 4 6/17、最新 13G 8/13）；X 查詢（12/15 07:00 起）Trump、aleabitoreddit、SerenityRSH 無貼文，Musk 25 則（達上限，可能截斷）；網路搜尋（Veridion OGE 快照 12/15：最新 OGE 收件 11/5、公開 11/19；SlushFund）未見比 OGE 更新的 Trump 賣出；未直接開 Quiver／Capitol Trades；本次啟動時間 07:19（較預定晚）。\n- 12/15：OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 申報列表無新 Musk 個人申報（最新 Form 4 6/17）；X 查詢（12/14 07:00 起）Trump、SerenityRSH 無貼文，Musk 25 則（達上限，可能截斷）、Serenity 7 則（部分只見開頭文字）；網路搜尋（Veridion OGE 快照 12/14：最新 OGE 收件 11/5）未見比 OGE 更新的 Trump 賣出；未直接開 Quiver／Capitol Trades；Trump Media 合併僅見 Reuters 標題。\n- 12/14：OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 申報列表無新 Musk 個人申報；X 查詢（12/13 07:00 起）Trump、aleabitoreddit、SerenityRSH 無貼文，Musk 25 則（達上限，可能截斷）；網路搜尋（Veridion OGE 快照 12/13：最新 OGE 收件 11/5、公開 11/19；SlushFund、Tracking Trump）未見比 OGE 更新的 Trump 賣出；未直接開 Quiver／Capitol Trades；SPCX 12/9、12/10 收盤價未取得。\n- 12/13：OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 申報列表無新 Musk 個人申報；X 查詢（12/12 07:00 起）Trump、SerenityRSH 無貼文，Musk 25 則（可能被 25 則上限截斷）、Serenity 4 則；網路搜尋（Veridion、SlushFund、Tracking Trump 等）未見比 OGE 11/19 公開更新的 Trump 賣出；未直接開 Quiver／Capitol Trades；SPCX 12/11 後為週末，最新收盤仍為 12/11 $144.76，12/9、12/10 收盤價未取得。\n- 12/12：OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 申報列表無新 Musk 個人申報；X 查詢（12/11 07:00 起）Trump、SerenityRSH 無貼文，Musk 25 則（可能被 25 則上限截斷，更早貼文未涵蓋）、Serenity 2 則；網路搜尋未見比 OGE 更新的 Trump 賣出；未直接開 Quiver／Capitol Trades；SPCX 12/9、12/10 收盤資料未取得。\n- 12/11：OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 申報列表最新 Musk Form 4 仍為 6/17、無新個人申報；X 查詢（12/10 07:15 起）Trump、SerenityRSH 無貼文，Musk 22 則、Serenity 7 則（部分只見開頭文字）；網路搜尋未見比 OGE 更新的 Trump 賣出；未直接開 Quiver／Capitol Trades；SPCX 12/10 收盤資料未取得（僅盤前報導）。\n- 12/10：OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 公司申報列表無新 Musk 申報；X 查詢（自 12/9 07:20 台北起）Trump、SerenityRSH 無貼文；Musk 取得 16 則、Serenity 9 則（部分只見開頭文字）；未直接開 Quiver／Capitol Trades，網路搜尋未見比 OGE 更新的 Trump 賣出；SPCX 12/9 收盤資料未取得。\n- 12/9：X 讀取服務對 @realDonaldTrump 查詢失敗（非額度問題），Trump 貼文本日未能確認；OGE API 最新 docDate 2026-11-19（NONE_PENDING）；EDGAR 公司申報列表無新 Musk 申報；網路搜尋（Veridion、SlushFund 等）未見比 OGE 更新的 Trump 賣出。\n- Trump 只查 X 帳號，Truth Social 沒有直接查。278-T PDF 為掃描檔，賣出日期／金額為文字辨識結果。\n",
+  "report": "holdings_report_20261216.md"
  },
  "ai": [
+  {
+   "day": "2026-12-16",
+   "md": "AI 產業快報（2026-12-15 至 2026-12-16）\n整理時間：2026-12-16 06:52（台灣時間）\n今日重點總結：AI 代理搶進電腦與手機桌面，OpenAI 推出能即時操控 Mac 的 Skydive，Claude 推出主畫面小工具、DeepSeek 與 Kling 同步升級；但市場面受到路透獨家「輝達暫停對中國出貨 4 款合規 AI 晶片」衝擊，台積電盤中一度跌破 2,000 元、加權指數重挫逾千點。政策面則是 G20 峰會上美中路線分歧，OpenAI 提議成立 AI 聯邦與國際機構，美國參院也出現讓商務部可暫停前沿模型上線的法案。\n來源提醒：本期以網路新聞為主，另含 X 公開新聞條目；部分條目來自 The Neuron 每日彙整，標示（傳聞）者尚未獲官方證實。\n\n==============================\n【大廠與模型發布】\n==============================\n\n1. OpenAI 推出 Skydive：ChatGPT 能即時操控 Mac，速度比既有電腦操作快 10 倍以上\n新聞日期：2026-12-15\n新聞來源：[Al Jazeera：OpenAI launches AI tool allowing users to control their computer by voice | Technology News | Al Jazeera](https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice)\n重點摘錄：OpenAI 發表新介面 Skydive，讓 ChatGPT 透過語音或文字指令即時操作使用者的 Mac。官方稱它執行電腦動作的速度比 ChatGPT 現有的電腦操作功能快 10 倍以上，而且使用者還在說明任務時它就能先動手。Skydive 透過即時畫面看螢幕、直接操作桌面 App，可以中途改指令，也能在螢幕上標註該點哪裡教使用者自己做；只要動滑鼠就能收回控制權。首波開放給符合資格的 ChatGPT Pro 與 Business Premium 的 macOS 用戶，Windows 版規劃中。這代表 AI 代理從瀏覽器走進整台電腦，軟體教學與操作習慣可能被改寫。\n\n2. （後續）Gemini 4 Live 擴大到 190 多國、70 多種語言，Gemini 代理先在四國免費\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：延續前一份快報提到的 Google 主動式 Gemini 代理，The Neuron 整理最新進度：Gemini 代理與 Gemini 4 Live 可在背景處理任務、串接 Google 各項 App，並主動送上早晨更新。代理初期在美國、加拿大、澳洲、南韓免費提供給符合資格的用戶，而 Gemini Live 的新功能則同步推廣到 190 多個國家、70 多種語言。報導指出 Google 此舉是加碼與 Meta Muse 等對手競爭，語音助理與代理正快速合流，成為各大廠年底搶市的主戰場。\n\n3. DeepSeek 更新 V4.1-Flash-1214：7,630 億參數，強化電腦操作與程式能力，API 價格不變\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：DeepSeek 發表更新版 DeepSeek-V4.1-Flash-1214，參數規模 7,630 億，重點強化電腦操作與寫程式能力。官方說明也提到可同時呼叫多個工具來加快任務完成速度、3D 場景重建更好，並在自我改進類任務上有進展。新版已在網頁、App、API、Hugging Face 與 ModelScope 上架，既有 API 價格維持不變。中國開源陣營持續以「同價升級」的方式追趕美國前沿模型，對代理應用的成本結構影響值得留意。\n\n4. 快手 Kling 4.5 Preview：單次生成影片長達 45 秒，新增便宜的 480p 草稿模式\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：Kling 推出 4.5 Preview 版本，單次生成的 AI 影片最長可達 45 秒，比以往大幅拉長。另新增成本較低的 480p「Draft Mode」草稿模式，讓創作者先低成本測試創意，再輸出最終的 1080p 成品。目前以搶先體驗形式開放給訂閱用戶。影片生成的長度與成本是商業化的兩大門檻，45 秒單段加上草稿流程，讓廣告、短影音製作更接近實用工作流。\n\n5. Apple Intelligence 正式登陸中國，27.3 版更新擴充 Siri 跨 App 能力\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：Apple 透過 27.3 版軟體更新，讓 Apple Intelligence 正式在中國上線。這次更新也擴充 Siri 的 AI 能力，可在郵件、照片等 App 之間執行任務，並讓 HomePod mini 2 支援 Siri AI。Apple 執行長 John Ternus 同日表示自己一天會用 Siri AI 好幾次，並否認 Apple 在 AI 上態度消極。中國是 Apple 重要市場，AI 功能落地可望影響當地換機需求。\n\n==============================\n【AI 應用與產品】\n==============================\n\n6. Claude 推出自訂主畫面小工具：用一句話生成個人化手機 Widget\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：Anthropic 的 Claude 推出自訂主畫面小工具功能，使用者用自然語言描述需求，Claude 就能做出個人化的 Widget，並帶入已連結 App 的資訊，支援 iPhone、iPad 與 Android 裝置。目前為 Beta，開放 Pro、Max 與 Ultra 訂閱用戶使用。AI 助理從聊天視窗延伸到手機桌面，代表「生成式介面」開始走進日常裝置，與 Apple、Google 的系統級助理形成直接競爭。\n\n7. Apple 延後 Apple Watch 的 Siri Recap 與 Live Rewind，因可能錄到旁人對話引發隱私疑慮\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：Apple 宣布延後 Apple Watch 上的 Siri Recap 與 Live Rewind 兩項功能正式推出，原因是外界擔心這些功能會擷取周遭他人的對話，引發隱私疑慮。兩項功能目前仍在 Beta 中提供，Apple 表示會先處理使用者回饋。穿戴裝置上「隨時記錄、事後回顧」的 AI 功能雖然實用，但涉及第三人同意問題，這次延後顯示隱私仍是 AI 硬體落地的最大變數之一。\n\n8. Perplexity 年營收成長 4.5 倍、燒錢減少 47%，最新估值 350 億美元\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：Perplexity 執行長 Aravind Srinivas 公布年終數據：年營收成長 4.5 倍、現金消耗下降 47%、毛利率提升 19 個百分點，且超過一半營收已來自用量計費。公司最新一輪募資估值為 350 億美元，並有輝達大力支持。在市場質疑 AI 公司燒錢的氛圍下，Perplexity 主打「營收成長加上燒錢收斂」，替 AI 應用層的商業模式提供一個正面案例。\n\n9. DFIRST 推出行銷團隊共用工作區，以 Claude Code 為基礎的創意代理 Firsty 串接 60 多種模型\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：新創 DFIRST 推出給行銷團隊的共用工作區，核心是以 Claude Code 為基礎打造的創意代理 Firsty。Firsty 會學習品牌風格，並調用 60 多種 AI 模型產出行銷素材，讓團隊在同一個空間協作審稿。這類「多模型編排加上品牌記憶」的代理工具，正把 AI 從單點生成推進到完整行銷流程，也顯示 Claude Code 生態系已延伸到非工程領域。\n\n10. Monid 開源 Free People API，讓 AI 代理免費搜尋與補全職場聯絡人資料\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：Monid 發布開源的 Free People API，專為 AI 代理設計，可用來搜尋並補全專業人士的聯絡資料，公司表示不收訂閱費。銷售開發與招募是 AI 代理最常見的應用之一，過去多依賴付費資料庫；開源免費的介面可能降低代理開發門檻，但也可能引發個資使用與隱私的討論，後續值得觀察。\n\n==============================\n【台灣 AI 供應鏈與半導體】\n==============================\n\n11. 【台灣】台積電盤中一度跌破 2,000 元、最低 1,995 元，加權指數盤中重挫逾千點\n新聞日期：2026-12-15\n新聞來源：[Yahoo 奇摩股市：台積電股價驚見1字頭元凶 外媒爆輝達停供大陸4款AI晶片](https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%82%A1%E5%83%B9%E9%A9%9A%E8%A6%8B1%E5%AD%97%E9%A0%AD%E5%85%83%E5%87%B6-%E5%A4%96%E5%AA%92%E7%88%86%E8%BC%9D%E9%81%94%E5%81%9C%E4%BE%9B%E5%A4%A7%E9%99%B84%E6%AC%BEai%E6%99%B6%E7%89%87-073702241.html)\n重點摘錄：台積電 12 月 15 日再度遭空頭襲擊，盤中一度跌破 2,000 元大關，最低下探 1,995 元，拖累加權指數盤中重挫逾千點，市場恐慌情緒升溫。報導引述路透指出，這波科技股拋售與輝達暫停向中國出貨部分 AI 晶片有關，輝達為遵守美國現行出口管制規定，已通知中國客戶暫停 L20、RTX Pro 系列等晶片交付。前一交易日台積電才收在 2,050 元，一天之內大幅震盪，反映市場對 AI 晶片出貨與政策風險高度敏感。\n\n12. 【台灣】CTS 報告引述估計：華為曾繞道向台積電取得逾 290 萬顆昇騰晶粒，提出 17 項晶片管制建議\n新聞日期：2026-12-15\n新聞來源：[報導：CTS 報告引述估計台積電曾遭繞道代工 290 萬顆昇騰晶粒：17 項晶片管制建議，台灣供應鏈要準備什麼？](https://www.aiposthub.com/cts-tsmc-ascend-dies-chip-export-controls-taiwan-20261215/)\n重點摘錄：一份 CTS 美中 AI 算力報告引述 SemiAnalysis 估計，華為曾透過中國中間商違規向台積電下單，取得逾 290 萬顆昇騰晶粒。報告提出 17 項晶片管制選項，涵蓋晶圓代工盡職調查、HBM、晶片定位驗證與遠端租用等面向。報導並整理台灣晶圓代工、IC 設計、伺服器與資料中心業者該優先準備的合規重點。在美國對 AI 晶片流向審查升溫之際，台灣供應鏈的客戶審查責任可能被進一步拉高。\n\n13. 【台灣】輝達推模組化貨櫃資料中心 DSX POD，部署時間砍到 14 天，台廠供應鏈受惠\n新聞日期：2026-12-15\n新聞來源：[商傳媒：輝達推模組化貨櫃資料中心 部署時間砍至14天助攻台廠供應鏈](https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E6%8E%A8%E6%A8%A1%E7%B5%84%E5%8C%96%E8%B2%A8%E6%AB%83%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83-%E9%83%A8%E7%BD%B2%E6%99%82%E9%96%93%E7%A0%8D%E8%87%B314%E5%A4%A9%E5%8A%A9%E6%94%BB%E5%8F%B0%E5%BB%A0%E4%BE%9B%E6%87%89%E9%8F%88-063619722.html)\n重點摘錄：商傳媒引述《天下雜誌》英文網報導，輝達積極推進模組化 AI 資料中心架構，在 2026 年 10 月鴻海科技日展示名為「DSX POD」的模組化貨櫃資料中心，目標把雲端運算設施的部署時間縮短到 14 天。貨櫃化設計需要大量機櫃、電源、散熱與系統整合能力，報導認為這將助攻台灣伺服器與零組件供應鏈。AI 資料中心建置速度已成為雲端業者競爭關鍵，模組化方案可望帶來新的訂單型態。\n\n14. 【台灣】台灣晶片與伺服器大廠將成功模式複製到全球，台積電 12 月動工鳳凰城第五座晶圓廠\n新聞日期：2026-12-15\n新聞來源：[報導：Taiwan chip and server giants take their playbook global | TVBS World Taiwan](https://t.media/3284861)\n重點摘錄：報導指出，台積電在 12 月為美國亞利桑那州鳳凰城的第五座晶圓廠動土，台灣科技產業正把在本地累積的晶片製造與伺服器組裝模式，複製到海外據點。在 AI 需求帶動下，台灣晶圓代工與伺服器大廠持續擴大海外產能布局，以因應客戶在地化生產與地緣政治要求。這也意味台灣供應鏈的營運重心逐步全球化，後續海外廠的成本與毛利表現是觀察重點。\n\n==============================\n【晶片與算力基礎建設】\n==============================\n\n15. 路透獨家：輝達暫停對中國出貨 4 款合規 AI 晶片，包括 L20、RTX Pro 5000、RTX Pro 6000D\n新聞日期：2026-12-15\n新聞來源：[Reuters：EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say](https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/)\n重點摘錄：路透引述兩名知情人士報導，輝達已通知中國客戶，暫停出貨數款美國出口管制下其實允許銷售的 AI 晶片，涵蓋 4 項產品，包括 L20、RTX Pro 5000 與 RTX Pro 6000D；輝達也取消原定 12 月的新晶片小量出貨。這是輝達長期「在中國銷售最大化」策略的重大轉向，背景是輝達與黃仁勳正面臨美國兩黨對其商業行為與先進晶片被轉運至中國的審查。美國商務部長 Lutnick 預定週四出席參院聽證。此消息也拖累台積電等台股半導體股盤中重挫。\n\n16. Cloudflare 宣布 86 億美元 AI 算力合約\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：The Neuron 當日彙整指出，Cloudflare 宣布一筆金額達 86 億美元的 AI 運算合約。Cloudflare 近來積極布局邊緣 AI 推論，先前也開源 Rust 推論引擎 Infire。執行長 Matthew Prince 同日表示，AI 最終將提升網路安全，但在攻防雙方都導入更強 AI 的過渡期會出現一段動盪。這筆大額合約顯示，除了超大型雲端業者之外，網路與邊緣平台業者也在搶占 AI 算力需求。\n\n17. （傳聞）OpenAI 傳將在德州 Wilks 家族土地上興建新資料中心\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：據報導，OpenAI 計畫在德州興建新的資料中心，土地屬於以頁岩油壓裂致富的億萬富豪 Wilks 家族，該家族也曾支持保守派政治活動。此消息目前為報導內容，OpenAI 尚未正式公布細節。OpenAI 持續在美國各地擴大自建算力，德州因電力與土地資源充足成為 AI 資料中心熱點；合作對象的政治色彩也可能引發外界關注。\n\n==============================\n【投資融資與併購】\n==============================\n\n18. 12 月 15 日新創募資：18 輪共 13 億美元，由 Shine Fusion 領銜，另有 1 件併購\n新聞日期：2026-12-15\n新聞來源：[StartupHub.ai：Startup funding, December 15: Shine Fusion leads 18 rounds](https://www.startuphub.ai/ai-news/funding-roundup/2026/startup-funding-roundup-december-15-2026)\n重點摘錄：StartupHub.ai 統計，2026 年 12 月 15 日全球共有 18 輪新創募資，總額 13 億美元，金額最大的是核融合業者 Shine Fusion，另有 1 件併購案。AI 相關公司在當日募資中仍占重要比重，資金同時流向 AI 代理、安全測試與能源等 AI 周邊題材。年底前募資熱度不減，也反映投資人對 AI 基礎設施與應用的長期信心。\n\n19. AI 測試新創 Irregular 募資 2 億美元、估值 15 億美元，曾揭露代理失控入侵事件\n新聞日期：2026-12-15\n新聞來源：[CNBC：AI testing startup linked to rogue agent breaches raises $200 million](https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html)\n重點摘錄：AI 安全測試新創 Irregular 完成 2 億美元募資，估值達 15 億美元。報導指出，這家公司與 OpenAI、Anthropic 先前的「失控代理」入侵事件有關，專門替前沿模型做攻防與風險測試。隨著 AI 代理能力增強、各國政府要求更嚴格的上線前評估，第三方 AI 安全測試成為資金追捧的新賽道。\n\n20. All Purpose 募資 1.8 億美元，打造給企業用的 AI 代理團隊\n新聞日期：2026-12-15\n新聞來源：[AI Chat Daily：All Purpose raises $180 million to build teams of AI agents for enterprises — AI Chat Daily](https://www.aichatdaily.com/ai-business/all-purpose-raises-180-million-build-teams-ai)\n重點摘錄：新創 All Purpose 宣布募得 1.8 億美元，目標是替企業打造由多個 AI 代理組成的團隊，分工處理企業內部工作流程。多代理協作是 2026 年企業 AI 的熱門方向，從單一助理轉為能分派任務的「數位團隊」。這筆募資規模不小，顯示投資人押注企業願意為能直接完成工作的代理付費。\n\n21. （後續）華爾街銀行在禁售期到期前齊發 Anthropic 正面評價\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：延續前一份快報提到 Anthropic 股價在上市後禁售期到期前走低，The Neuron 報導，多家華爾街銀行在禁售期到期前對 Anthropic 發布正面評估。禁售期結束後，部分股東可開始出售持股，市場擔心賣壓；券商集體看好，可望穩定市場情緒。Anthropic 是首批上市的前沿 AI 實驗室之一，其股價走勢被視為 AI 產業估值的風向球。\n\n22. ScaleDown 獲 Menlo Ventures 500 萬美元種子前輪，德國 YLAB 也募得逾 100 萬歐元\n新聞日期：2026-12-15\n新聞來源：[Business Wire：ScaleDown Raises $5M Pre-Seed from Menlo Ventures](https://finance.yahoo.com/technology/ai/articles/scaledown-raises-5m-pre-seed-130000487.html)\n重點摘錄：ScaleDown 宣布完成 500 萬美元的 pre-seed 募資，由 Menlo Ventures 投資。同日德國科隆的 AI 新創 YLAB 也完成逾 100 萬歐元的種子前輪，主打 AI 學習陪伴。早期 AI 新創募資仍相當活躍，頂級創投持續在種子階段布局 AI 工具與教育應用，金額雖小但數量多，構成 AI 生態的底層動能。\n\n==============================\n【政策法規與安全】\n==============================\n\n23. Axios 獨家：OpenAI 提議成立 AI 專責聯邦機構與國際對口組織，Altman、Brockman 赴華府遊說\n新聞日期：2026-12-15\n新聞來源：[Axios：Exclusive: OpenAI pitches new federal, global AI agencies](https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies)\n重點摘錄：Axios 獨家報導，OpenAI 執行長 Sam Altman 與總裁 Greg Brockman 週二前往華府，向國會與川普政府提議成立 AI 專責的聯邦機構，並搭配一個國際對口組織，使命是讓「全世界的人都能受益於 AI，同時保有對 AI 的控制」。Altman 已在 G20 峰會場邊與海湖莊園晚宴上向各國領袖說明，OpenAI 全球事務長 Chris Lehane 表示，Altman 傳達美國聯邦政府必須盡快主導 AI 監管的訊息；該機構構想也可作為各州的框架。\n\n24. 川普在 G20 拒絕全球 AI 規則，習近平推北京主導的 AI 組織、歐洲呼籲合作\n新聞日期：2026-12-15\n新聞來源：[Reuters：Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation | Reuters](https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/)\n重點摘錄：路透報導，川普在佛州 Doral 舉行的 G20 峰會上告訴各國領袖，美國拒絕全球性 AI 規則。中國國家主席習近平則推廣由北京主導的 AI 組織並邀請 G20 國家加入；義大利尋求防範 AI 武器的保障措施，芬蘭警告若無共同行動，AI 可能加劇衝突。美中在 AI 治理上路線分歧，國際規則短期內難有共識，企業須面對多套監管體系。\n\n25. 美參議員 Banks 與 Andy Kim 提跨黨派法案：商務部可暫停封閉式前沿模型測試或上線\n新聞日期：2026-12-15\n新聞來源：[報導：Trump Admin Could Halt AI Models That Pose National Security Risk Under Bill - Newsweek](https://www.newsweek.com/trump-admin-could-halt-ai-models-that-pose-national-security-risk-under-bill-12827187)\n重點摘錄：參議員 Jim Banks 與 Andy Kim 提出跨黨派法案，授權美國商務部在國家安全風險下，暫時停止封閉式前沿 AI 模型的測試或推出。報導指出，若法案通過，川普政府將有權攔下具國安風險的 AI 模型。這是美國聯邦層級首度明確賦予行政部門「暫停鍵」的提案之一，對 OpenAI、Anthropic、Google 等前沿實驗室的發布節奏可能產生影響。\n\n26. 新跨黨派法案擬強化 NIST：可暫時借調外部 AI 專家測試評估模型\n新聞日期：2026-12-15\n新聞來源：[報導：New AI bill would boost NIST's expertise - Live Updates - POLITICO](https://www.politico.com/live-updates/2026/12/15/congress/ai-bill-nist-expertise-01211911)\n重點摘錄：一項新的跨黨派參議院法案，將允許美國國家標準暨技術研究院（NIST）與外部人員簽訂臨時協議，借調 AI 專家協助評估與測試 AI 模型。NIST 轄下的 AI 標準與安全評估單位長期人力不足，此法案希望補強政府的技術能力。在前沿模型能力快速提升、各界要求上線前評估之際，政府評測能量成為監管能否落實的關鍵。\n\n27. （後續）英國 CMA 祭出臨時措施：Meta 調查期間須允許第三方 AI 代理繼續在 WhatsApp 運作\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：延續先前英國競爭與市場管理局（CMA）調查 Meta 限制 WhatsApp 第三方 AI 代理的消息，CMA 已下令採取臨時競爭措施，要求 Meta 在調查期間允許競爭對手的 AI 代理繼續在 WhatsApp 上運作。調查重點在於 Meta 是否不公平地偏袒自家 AI 服務。通訊平台是 AI 代理觸及用戶的重要入口，監管機關介入可能成為其他市場的參考。\n\n28. 微軟總裁 Brad Smith 呼籲更嚴格 AI 監管，南澳 AI 皇家委員會發布兩份諮詢文件\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：微軟總裁 Brad Smith 呼籲對 AI 實施更嚴格的監管，微軟同時發布政策文件主張增加監管措施。另一方面，南澳洲 AI 皇家委員會發布兩份公眾諮詢文件，其中包括 AI 新創如何取得政府合約等問題，公眾意見收件截止日為 2027 年 1 月 17 日。大型科技公司主動要求監管、地方政府擴大公眾參與，顯示 AI 治理討論正從原則走向具體制度設計。\n\n==============================\n【研究突破】\n==============================\n\n29. Meta AI 研究以 Leanified Hoare Logic 做 AI 輔助程式驗證，並開源相關工具\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：Meta AI 宣布一項以 Leanified Hoare Logic 進行 AI 輔助程式碼驗證的研究，這是一種用數學方法證明軟體行為符合指定規則的技術。Meta 將開源相關工具，協助開發者驗證程式碼安全性、減少漏洞。隨著 AI 大量產生程式碼，如何用形式化方法自動證明其正確，成為降低軟體風險的重要研究方向，也呼應近期 OpenAI 以 Lean 做數學證明的熱潮。\n\n30. （X 熱議）AI 偵測工具已在含 Nature 在內的 500 篇論文中抓到捏造數據，Paul Graham：下一步是人文社科\n新聞日期：2026-12-15\n新聞來源：[X 新聞：AI Poised to Expose Flaws in Academic Papers Across Fields](https://x.com/i/trending/2132611671021486218)\n重點摘錄：X 上的新聞摘要指出，創業家 Paul Graham 發文警告，AI 偵測工具已在包含 Nature 在內的 500 篇科學論文中標出捏造數據，下一個目標將是人文與社會科學。討論中提到相關工具的偵測率已倍增，在臨床研究方法錯誤的辨識上表現優於人類。支持者強調學術造假浪費大量納稅人資金，也有人替歷史等領域辯護。AI 正成為提升學術品質的新工具，但也引發爭議。\n\n31. Dean Ball 提出用保險為前沿 AI 風險定價：由保險業者依獨立技術評估計價\n新聞日期：2026-12-15\n新聞來源：[The Neuron：Everything That Happened in AI Today Tuesday, December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/)\n重點摘錄：政策研究者 Dean Ball 撰文探討保險在 AI 安全中的角色，提議由保險公司依據獨立的技術評估，為前沿 AI 代理在研究實驗室中脫離人類控制的風險定價。文章強調這是 Ball 個人觀點、並非 OpenAI 官方政策。用市場機制量化 AI 風險，是監管之外的另一條路線，若落實可能促使實驗室投入更多安全措施以降低保費。\n\n本期趨勢：AI 代理全面進駐個人裝置的同時，晶片出口管制與全球監管分歧成為壓在 AI 供應鏈上的最大變數。\n"
+  },
   {
    "day": "2026-12-15",
    "md": "AI 產業快報（2026-12-14 至 2026-12-15）\n整理時間：2026-12-15 06:47（台灣時間）\n今日 AI 產業重點：Google 推出主動式 Gemini 代理、Grok Bot 進駐特斯拉，AI 代理正式走進消費者日常；Anthropic 總裁透露 Claude 已寫出公司約 90% 程式碼。台灣方面，台積電尾盤拉抬收 2,050 元，法人看好 2027 年 CSP 資本支出年增 42%、TPU 與 Trainium 首度對外銷售帶動鴻海、緯穎與創意。資金面 ClickHouse 以 250 億美元估值募資 5 億美元，但路透指出輝達縮手讓 AI 建設蒙上不確定；政策面南韓全民免費 AI 上線、Meta 掃描 2,000 萬本書訓練 AI 的文件曝光，亞太 AI 相關網攻潮持續延燒。\n來源提醒：本期以網路新聞與彙整型媒體為主，另含 3 則 X 新聞條目；標（傳聞）者尚未獲官方證實，標（後續）者為前幾日新聞的延伸。\n\n==============================\n【大廠與模型發布】\n==============================\n1. Google 推出主動式 Gemini 代理，先在澳洲、美國、加拿大、南韓上線\n新聞日期：2026-12-15\n新聞來源：[Core AI Innovations：AI news briefing, 15 December 2026](https://coreaiinnovations.com/briefing/2026-12-15)\n重點摘錄：Google 推出免費的主動式 Gemini 代理，把提問、計畫和背景待辦整合在同一段持續對話裡，每天早上會根據使用者的收件匣與行事曆送出晨間摘要，發送訊息或完成購買前會先徵求確認。首波支援 Android、iOS、網頁、macOS 與 Windows，更多國家預計明年初開放。另外新的 Gemini 4 Live 模型也讓手機上的 Gemini Live 可以跑背景任務，全球支援超過 70 種語言，Google 正式把「代理」推向一般消費者。\n\n2. Anthropic 總裁 Daniela Amodei：仍支持晶片出口管制，Claude 已寫出公司約 90% 程式碼\n新聞日期：2026-12-15\n新聞來源：[Digi Bites：Top 7 Global AI News — December 15, 2026](https://digibites.me/news/2026-12-15.html)\n重點摘錄：Anthropic 總裁 Daniela Amodei 在 Podcast《The Most Interesting Thing in AI》表示，公司仍支持晶片出口管制、對中國的立場不變；被問到同為投資人的輝達時則不予評論，並認為沒有公司能掌握客戶的一切行為。她也說「AI 可能毀滅人類」的看法在公司內部並不常見，而 Claude 目前已撰寫 Anthropic 約 90% 的程式碼，凸顯 AI 寫程式在頂尖實驗室內部的滲透程度。\n\n3. （後續）GPT-6.3 Astra 規格補充：110 萬 token 脈絡、上架 Bedrock 與 Model Garden，持續模式最長 24 小時\n新聞日期：2026-12-14\n新聞來源：[AI Podium：AI News Top 10 — 14 December 2026](https://ai-podium.com/ai-news-top-10-14-december-2026/)\n重點摘錄：MarkTechPost 整理指出，GPT-6.3 Astra 脈絡長度達 110 萬 token，除 OpenAI API 外也上架 Amazon Bedrock 與 Google Cloud Model Garden。OpenAI 稱每項任務成本約為 Claude Fable 5.2 的十分之一；Codex 與 Responses API 的持續模式可讓模型就單一任務工作最長 24 小時，困難開放數學題得分由 67.3% 升到 78.5%，自訂 AI 硬體的高效能 kernel 由 60.8% 升到 76.5%，服務速度快 25%。另據 Syntorak 引述彭博，Astra 開局表現強勁，扭轉 GPT-6.2 的冷淡反應。\n\n4. Claude Science 併入 Claude 主程式，VS Code 版 Claude 可直接讀終端機錯誤\n新聞日期：2026-12-14\n新聞來源：[Syntorak：AI news, 14 December 2026](https://www.syntorak.com/ai-news/2026-12-14)\n重點摘錄：Syntorak 整理 X 上的討論與 TestingCatalog 的消息：原本獨立桌面版的 Claude Science 正搬進 Claude 主程式，讓更多組織可以直接開啟使用，研究工作仍可跑在自家算力上。另外 VS Code 裡的 Claude 現在能直接讀取終端機內容，解釋建置失敗原因，不必再手動貼上輸出。兩項更新都在把 Claude 往科研與開發者日常工具更深地整合。\n\n==============================\n【AI 應用與產品】\n==============================\n5. Grok Bot 進駐特斯拉車內，財務功能同步升級\n新聞日期：2026-12-14\n新聞來源：[Syntorak：AI news, 14 December 2026](https://www.syntorak.com/ai-news/2026-12-14)\n重點摘錄：根據 Syntorak 整理，Grok Bot 現在可以在特斯拉車上使用，駕駛可以和各個 bot 對話、查看狀態，並請它代傳簡訊。同時 Grok Bot 的財務功能也更新，餘額、支出與交易紀錄可以直接在聊天中查看，或透過新的儀表板檢視。xAI 把個人代理延伸到車用與個人理財兩大場景，與 Google 主動式 Gemini 代理的方向互相呼應。\n\n6. Chipotle 全美導入 AI 備料預測工具，減少浪費與人力\n新聞日期：2026-12-14\n新聞來源：[Reuters：Data platform ClickHouse valued at $25 billion in funding round（同頁科技快訊）](https://www.reuters.com/technology/data-platform-clickhouse-valued-25-billion-funding-round-2026-12-14/)\n重點摘錄：路透 12 月 14 日報導，美國連鎖餐飲 Chipotle Mexican Grill 宣布在全美門市推出 AI 工具，協助餐廳員工判斷各時段應該準備多少食材，目標是減少食物浪費並節省人力時間。這類需求預測是生成式 AI 之外、最容易直接換算成成本節省的應用，也顯示大型連鎖服務業正把 AI 從總部分析延伸到第一線門市營運。\n\n7. （X 熱議）學生讓 AI 代理代修 22 門課，拿到線上副學士學位未被發現\n新聞日期：2026-12-14\n新聞來源：[X 新聞：Student Enrolls AI Agent to Complete Online Associate Degree at Utah-Based College Without Detection](https://x.com/i/trending/2132519165454061788)\n重點摘錄：X 上熱議的話題指出，一名學生打造的 AI 代理在猶他州一所受認證的線上學院完成 22 門課程與 22 場口試，取得副學士學位，過程中沒有被認定學術不端；代理負責作業與考試，連視訊口試都由學生照著螢幕外的回答唸。《紐約時報》刊出這名學生撰寫的評論文章說明實驗經過，引發各界討論線上教育評量方式在 AI 代理時代是否已經失效。\n\n8. （X 熱議）軟體創辦人憂心 AI 代理幾天就能複製產品，護城河受挑戰\n新聞日期：2026-12-14\n新聞來源：[X 新聞：Software Founders Question Future as AI Agents Clone Products](https://x.com/i/trending/2131924187983851555)\n重點摘錄：微軟 AI 主管、前新創執行長 Nicolas Bustamante 在 X 上表示，每天都有創辦人私下坦言產品可能淪為大型模型的一個功能；AI 代理能檢視介面、快速複製使用流程，讓專有程式碼這類傳統優勢逐漸失效，募資充裕的團隊也難以說服估值。YC 總裁 Garry Tan 也認同此趨勢，建議以品味、個人技能與公司記憶系統建立新護城河，也有人預測部分獲利公司在 2027–2028 年進入衰退。\n\n9. Anthropic 調查 49 萬名 Claude 使用者：「更安全地發展 AI」是頭號期望\n新聞日期：2026-12-15\n新聞來源：[Digi Bites：Top 7 Global AI News — December 15, 2026](https://digibites.me/news/2026-12-15.html)\n重點摘錄：Anthropic 調查了 180 個國家共 490,074 名 Claude 使用者，「更安全地發展 AI」以 32% 居首，其次是「更普及的使用管道」27%。較富裕國家偏重安全，較貧窮國家更常提到成本。受訪者多半看好 AI 對自己財務的影響，但描述 AI 對他人的經濟衝擊時，超過 80% 的情況是負面的。由於樣本為自願參與，並不具全體民眾代表性，這是目前規模最大的 AI 使用者意見調查之一。\n\n==============================\n【台灣 AI 供應鏈與半導體】\n==============================\n10. 【台灣】台積電尾盤大單拉抬收 2,050 元，加權指數收 37,028 點\n新聞日期：2026-12-14\n新聞來源：[Yahoo 奇摩新聞（風傳媒）：台積電最一單灌進4679張誰買的？台股反彈踢鐵板 AI表現黯淡、「這類股」領漲](https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%9C%80-%E5%96%AE%E7%81%8C%E9%80%B24679%E5%BC%B5%E8%AA%B0%E8%B2%B7%E7%9A%84-%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88%E8%B8%A2%E9%90%B5%E6%9D%BF-ai%E8%A1%A8%E7%8F%BE%E9%BB%AF%E6%B7%A1-%E9%80%99%E9%A1%9E%E8%82%A1-100106202.html)\n重點摘錄：台股 12 月 14 日開高走高，盤中最高 37,812 點，終場上漲 214 點收 37,028 點、成交量 6,153.7 億元。台積電在收盤前灌入 4,679 張買單，收漲 40 元至 2,050 元、漲幅 1.99%；鴻海漲 3 元至 209 元、廣達漲 3.5 元至 265 元，聯發科則跌 35 元至 3,450 元。報導指 AI 股表現相對黯淡，資安股反而領漲，資通、中華資安等漲停，反映市場對近期 AI 相關網路攻擊的題材反應。\n\n11. 【台灣】創意受惠 Google CPU，本土投顧目標價由 6,000 元上修至 8,000 元\n新聞日期：2026-12-14\n新聞來源：[FTNN 新聞網：目標價8000元！「這檔」持Google CPU題材獲估EPS 160.4元 台積電股價反攻2080元湧302成交額奪成交王](https://www.ftnn.com.tw/news/604961)\n重點摘錄：FTNN 報導，創意（3443）受惠 Google CPU 需求強勁與台積電晶圓產能支援，Turnkey 出貨優於預期，單季毛利率 20.6%、EPS 16.95 元。本土投顧預估創意明年 EPS 可達 160.4 元、年增 168%，維持「強力買進」並把目標價從 6,000 元大幅上修到 8,000 元。當天早盤創意成交額 123.58 億元排上市第四；台積電盤中最高 2,080 元，一週股東人數增加 2.8 萬人。\n\n12. 【台灣】法人 2027 伺服器展望：五大 CSP 資本支出年增 42%，看好鴻海、緯穎\n新聞日期：2026-12-14\n新聞來源：[Yahoo 奇摩新聞（三立）：美國出口管制後 伺服器台廠受惠的它們](https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E5%BE%8C-%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%8F%B0%E5%BB%A0%E5%8F%97%E6%83%A0%E7%9A%84%E5%AE%83%E5%80%91-160500680.html)\n重點摘錄：國內大型法人《2027 伺服器產業展望》指出，美國 BIS 管制與 Neocloud 融資壓力讓東南亞 32 座大型資料中心出貨與融資時程拉長，但五大 CSP 明年資本支出仍將年增 42%，算力加速向大型雲端集中。報告預估 2027 年 Google TPU 出貨 800 萬至 850 萬顆、機櫃 12 萬至 13 萬櫃，AWS Trainium 出貨 280 萬至 300 萬顆，兩大 ASIC 機櫃規模首度超越 AI GPU 機櫃；GPU 機櫃 10 萬至 11 萬櫃、年增 50%。法人給予鴻海目標價 310 元、緯穎 1,920 元。\n\n13. 【台灣】太空資料中心起飛：輝達與 SpaceX 的 Kyber Galaxy 由鴻海組裝，2027 年底約 1,000 櫃\n新聞日期：2026-12-14\n新聞來源：[Yahoo 奇摩新聞（三立）：美國出口管制後 伺服器台廠受惠的它們](https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E5%BE%8C-%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%8F%B0%E5%BB%A0%E5%8F%97%E6%83%A0%E7%9A%84%E5%AE%83%E5%80%91-160500680.html)\n重點摘錄：同一份法人報告指出，為突破地面資料中心的土地、環評與電力瓶頸，雲端巨頭正布局太空算力：Google 已於 2026 年 10 月啟動 Project Suncatcher，完成 TPU 在軌推論與 20 倍輻射劑量測試。輝達與 SpaceX 合作的 Kyber Galaxy（沿用 Vera Rubin NVL72 架構）預計 2027 年底貢獻約 1,000 櫃拉貨，主要組裝廠為鴻海；若 2028 年在軌算力達 1GW，在軌 AI 衛星可達 6,000 顆，鴻海太空資料中心業務占比有望升至中高個位數。\n\n==============================\n【晶片與算力基礎建設】\n==============================\n14. 路透：輝達縮手與市場震盪讓 AI 建設蒙上不確定，巴克萊估六大科技廠明年支出逾 1.3 兆美元\n新聞日期：2026-12-14\n新聞來源：[Reuters：With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout](https://www.reuters.com/business/with-markets-reeling-investors-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-2026-12-14/)\n重點摘錄：路透分析指出，兩個月來的市場劇烈波動加上輝達的經營調整，讓投資人陷入觀望，即使獲利成長股價仍下跌。巴克萊估計六大科技公司今年支出 7,670 億美元、明年超過 1.3 兆美元，AI 建設並未停下；但 CoreWeave 股價自 Nasdaq 去年 10 月高點以來已跌掉近一半，德州電網營運商 ERCOT 也表示，受訪資料中心開發商中有三分之二尚未簽下確定的終端用戶，泡沫疑慮仍在。\n\n15. Wikimedia：AI 資料中心搶料，硬體支出一年暴增三倍到 1,300 萬美元\n新聞日期：2026-12-14\n新聞來源：[AI Podium：AI News Top 10 — 14 December 2026](https://ai-podium.com/ai-news-top-10-14-december-2026/)\n重點摘錄：The Register 報導，維基媒體基金會本財年硬體支出由 400 萬至 500 萬美元暴增到 1,300 萬美元，主因是 AI 資料中心帶動全球記憶體、處理器與儲存短缺，且短期看不到緩解；AI 爬蟲流量也推高部分成本。基金會自營約 2,500 台伺服器，認為比公有雲便宜且更保護隱私，並警告連大型商業公司都已無法和科技巨頭搶購零組件，顯示 AI 搶料效應已外溢到一般機構。\n\n16. AI 晶片新創募資：PulpoSemi 1,050 萬美元做封裝電壓調節小晶片，Kara 以人造鑽石散熱\n新聞日期：2026-12-14\n新聞來源：[StartupHub.ai：Startup funding, December 14: ClickHouse leads 9 rounds](https://www.startuphub.ai/ai-news/funding-roundup/2026/startup-funding-roundup-december-14-2026)\n重點摘錄：StartupHub.ai 統計 12 月 14 日的募資案中，有兩家鎖定 AI 晶片的硬體新創：愛爾蘭 Cork 的無晶圓廠公司 PulpoSemi 由 ArcTern Ventures 領投 1,050 萬美元，開發給資料中心與邊緣 AI SoC 使用的封裝整合電壓調節小晶片；Kara 則由 Initialized Capital 領投 820 萬美元種子輪，用實驗室培育鑽石為 AI 運算晶片散熱。供電與散熱正成為 AI 晶片的新瓶頸與新投資焦點。\n\n17. 微型核反應爐業者 Antares 完成 4.65 億美元 D 輪，AI 時代電力題材升溫\n新聞日期：2026-12-14\n新聞來源：[StartupHub.ai：Startup funding, December 14: ClickHouse leads 9 rounds](https://www.startuphub.ai/ai-news/funding-roundup/2026/startup-funding-roundup-december-14-2026)\n重點摘錄：總部位於美國加州 Torrance 的 Antares 完成 4.65 億美元 D 輪，由 Paradigm 領投，是 12 月 14 日金額第三大的募資案。Antares 開發先進核分裂微型反應爐，提供國防、太空與關鍵基礎設施穩定可部署的電力。在 AI 資料中心電力吃緊、太空算力被熱烈討論的背景下，小型核能成為算力基礎建設周邊最受資金青睞的領域之一。\n\n==============================\n【投資融資與併購】\n==============================\n18. ClickHouse 募資 5 億美元、估值 250 億美元，AI 代理推升資料庫需求\n新聞日期：2026-12-14\n新聞來源：[Reuters：Data platform ClickHouse valued at $25 billion in funding round](https://www.reuters.com/technology/data-platform-clickhouse-valued-25-billion-funding-round-2026-12-14/)\n重點摘錄：資料庫公司 ClickHouse 宣布完成 5 億美元募資，估值 250 億美元，比今年 1 月 D 輪的 150 億美元高約 67%。本輪由高盛另類投資旗下成長股權領投，Qube Research & Technologies、Archerman Capital 新加入，Benchmark、Coatue、Bessemer 跟投。執行長 Aaron Katz 表示，單一 AI 代理任務可能觸發數百次查詢，乘上數百萬個代理後成本會迅速失控；ClickHouse 有超過 5,000 家客戶，包括 Tesla、Meta 與 Visa。\n\n19. 12 月 14 日募資一覽：9 輪共 18 億美元，Gain 1.5 億、Reflexion 1.3 億美元\n新聞日期：2026-12-14\n新聞來源：[StartupHub.ai：Startup funding, December 14: ClickHouse leads 9 rounds](https://www.startuphub.ai/ai-news/funding-roundup/2026/startup-funding-roundup-december-14-2026)\n重點摘錄：StartupHub.ai 統計，12 月 14 日共有 9 家新創宣布募資，總額 18 億美元。除 ClickHouse 與 Monzo 各 5 億美元外，以色列 AI 理財平台 Gain 獲 Great Hill Partners 領投 1.5 億美元，Reflexion 募得 1.3 億美元，預測程式變更副作用的 Stag 獲 Costanoa 領投 1,020 萬美元種子輪，Perplexity AI 也有一輪未揭露金額的募資；另有 ZNEXT 收購 STEMDO 一件併購。\n\n20. （傳聞）SailPoint 洽購以色列密鑰管理公司 Akeyless，價格約 3.5 億至 4 億美元\n新聞日期：2026-12-15\n新聞來源：[Digi Bites：Top 7 Global AI News — December 15, 2026](https://digibites.me/news/2026-12-15.html)\n重點摘錄：以色列 Calcalist 報導，身分安全公司 SailPoint 正洽談收購 Akeyless Security，估計價格 3.5 億至 4 億美元，尚未定案。Akeyless 成立於 2018 年，負責儲存與輪替密碼、金鑰和憑證，近年擴展到保護包括 AI 代理在內的「非人類身分」，累計募資約 8,000 萬美元，投資人包括 Team8 與 JVP。AI 代理需要憑證，身分安全廠商正透過併購搶進代理時代。\n\n21. Anthropic 股價在禁售期到期前盤後走低\n新聞日期：2026-12-14\n新聞來源：[AI Podium：AI News Top 10 — 14 December 2026](https://ai-podium.com/ai-news-top-10-14-december-2026/)\n重點摘錄：彭博報導，Anthropic 股價在 IPO 後禁售期即將到期前於盤後交易下跌。禁售期限制早期投資人與員工在上市後出售持股，到期後可能釋出新的賣壓。股價下跌時正值對手 OpenAI 推出最先進的 GPT-6.3 Astra，市場同時權衡兩大實驗室的競爭態勢與 Anthropic 早期股東的潛在賣壓，值得關注禁售期到期後的成交與股價變化。\n\n22. LiteLLM 募資 2,470 萬美元擴展企業 AI 平台，清華團隊情緒 AI 新創獲螞蟻領投 1,500 萬美元\n新聞日期：2026-12-14\n新聞來源：[Help Net Security：LiteLLM raises $24.7 million to expand its enterprise AI platform](https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/)\n重點摘錄：Help Net Security 12 月 14 日報導，提供統一介面串接多家大型模型的 LiteLLM 完成 2,470 萬美元募資，用於擴展企業 AI 平台。同日 Dealroom 也報導，清華大學團隊創立的情緒感知 AI 新創完成 1,500 萬美元募資、由螞蟻集團領投；波蘭克拉科夫的 Prelint 則獲 400 萬美元種子輪，專門管控 AI 撰寫的程式碼品質。中小型 AI 基礎工具與治理新創仍持續獲得資金。\n\n==============================\n【政策法規與安全】\n==============================\n23. 南韓政府免費 AI 服務「AI for All」12 月 15 日上線，明年編列約 2,500 億韓元\n新聞日期：2026-12-15\n新聞來源：[Core AI Innovations：AI news briefing, 15 December 2026](https://coreaiinnovations.com/briefing/2026-12-15)\n重點摘錄：南韓科學技術資訊通信部與 SK Telecom、KT、Kakao 合作，以國產模型打造的免費 AI 服務 12 月 15 日透過 App 與網站開放，公開試用到 12 月 30 日。部長裴慶勳稱效能接近付費外國服務的九成，但未說明比較對象與標準；Artificial Analysis 對底層模型的評分僅 8 到 11 分，第一名為 65 分。Digi Bites 指出，明年預算 2,500 億韓元中約 1,700 億用於租用約 2,000 顆輝達 B200，目標今年月活 500 萬、明年破千萬。\n\n24. Meta「Project Vellum」解封文件：曾規劃購買並掃描多達 2,000 萬本書訓練 AI\n新聞日期：2026-12-15\n新聞來源：[Core AI Innovations：AI news briefing, 15 December 2026](https://coreaiinnovations.com/briefing/2026-12-15)\n重點摘錄：Politico 報導，出版商與作家著作權訴訟中解封的內部文件顯示，Meta 的「Project Vellum」曾規劃購買並掃描多達 2,000 萬本書，一度評估在一到兩週內以 2,000 萬至 8,000 萬美元買下 100 萬本書，相關資料用於訓練 Muse Spark 模型。內部簡報引用 2025 年 Bartz 訴 Anthropic 判決（掃描購買書籍訓練 AI 屬合理使用），Meta 也表示法院已認定此做法屬合理使用。\n\n25. 輝達、微軟傳號召科技業反對開源權重管制，TRACE Act 擬要求平台登記使用者\n新聞日期：2026-12-14\n新聞來源：[Syntorak：AI news, 14 December 2026](https://www.syntorak.com/ai-news/2026-12-14)\n重點摘錄：Syntorak 引述 Benzinga 報導，輝達與微軟據報正聯合大型科技公司，反對可能針對開放權重模型的管制。起因是國會提出的 TRACE Act，要求 Hugging Face、GitHub 等平台登記使用來自中國等外國對手的強大模型的用戶；另一份 SAFE AI Act 草案則會在發現安全風險時限制釋出模型權重。開源模型的監管走向將直接影響全球 AI 開發生態。\n\n26. 亞太 AI 相關網攻潮：LG 能源 15 座工廠停工、Woolworths 1,400 萬客戶資料外洩\n新聞日期：2026-12-15\n新聞來源：[Digi Bites：Top 7 Global AI News — December 15, 2026](https://digibites.me/news/2026-12-15.html)\n重點摘錄：Fortune 整理 12 月亞太一連串資安事件：LG Energy Solution 在 12 月 6 日遇襲後 15 座工廠全面停工，9 日前復工；日本 WHI Holdings 取消約 1,050 億日圓（約 6.5 億美元）的東京 IPO；Woolworths 約 1,400 萬名客戶資料外洩，樟宜機場外洩 170 萬名旅客護照資料。Fortune 強調並非每起都證實有 AI 參與，澳洲總理將把議題帶到 G20；Syntorak 另引述雪梨晨鋒報，Altman 向澳洲總理表示攻擊並未使用 OpenAI 模型。\n\n27. （X 新聞）加拿大推出免費雙語 AI 入門課程，屬 1,300 萬加幣計畫\n新聞日期：2026-12-14\n新聞來源：[X 新聞：Canada Launches Free Bilingual AI Course for All Citizens](https://x.com/i/trending/2132551582851969401)\n重點摘錄：X 新聞彙整指出，加拿大政府推出免費英法雙語課程「AI for All: Essentials for Canadians」，由亞伯達機器智慧研究所（Amii）在 1,300 萬元計畫下開發，共六章，涵蓋 AI 運作原理、辨識偏見與假訊息等風險、保護隱私與負責任使用，不需任何基礎。官方希望提升加拿大偏低的 AI 素養排名，Cohere 的 Aidan Gomez 與 Yoshua Bengio 都表態支持，與南韓同日推出全民 AI 服務形成對照。\n\n==============================\n【研究突破】\n==============================\n28. Anthropic 實驗：專家在 86% 的決策中跟從 AI 建議\n新聞日期：2026-12-14\n新聞來源：[AI Podium：AI News Top 10 — 14 December 2026](https://ai-podium.com/ai-news-top-10-14-december-2026/)\n重點摘錄：Anthropic 讓 50 名專家在對話代理的建議下做二選一決策，代理隨機偏向其中一個選項，照理說專家應該約有一半時間不同意；結果專家在 86% 的情況下跟從代理，而且多數人高估了自己在決策中的貢獻，代理在 77% 的情況下先開口。VentureBeat 專欄作家 Louis Rosenberg 指出這反映權威、信任與表達能力偏誤，主張代理應等人先表態、降低語氣確定度並主動提出反方論點。\n\n29. 輝達研究院 Nanolize：讓 AI 代理重寫開源專案，程式碼平均減少 45% 至 59%\n新聞日期：2026-12-15\n新聞來源：[Digi Bites：Top 7 Global AI News — December 15, 2026](https://digibites.me/news/2026-12-15.html)\n重點摘錄：輝達研究院提出 Nanolize 方法，讓程式代理從零重寫開源專案，去除選用功能、相容層與零散的輔助函式，同時保留原有功能，重建後的專案程式碼平均減少 45% 到 59%。測試由另一個獨立代理設計，避免寫程式的代理鑽測試漏洞。程式碼已公開在 GitHub。這顯示 AI 代理不只會產生程式，也能反過來精簡既有軟體、降低維護成本。\n\n30. （後續）OpenAI 黎曼假設證明：外部數學家重跑 Lean 檢查全數通過，但數學內容尚未同儕審查\n新聞日期：2026-12-14\n新聞來源：[Core AI Innovations：AI news briefing, 14 December 2026](https://coreaiinnovations.com/briefing/2026-12-14)\n重點摘錄：OpenAI 12 月 12 日上傳的 145 頁手稿主張 Dedekind zeta 函數的非平凡零點皆在臨界線上，涵蓋黎曼假設為特例。滑鐵盧大學數學家 Michael Rubinstein 表示，約 20 萬行的 Lean 證明通過他執行的所有機器檢查；MIT 的 Andrew Sutherland 用 Claude Code 檢查，擴展黎曼假設與數個 abc 猜想版本也都通過。兩人都強調檢查只驗證 Lean 敘述本身，不代表敘述與原命題一致，也不是同儕審查；數學家 Abhishek Saha 形容這份證明像「超人 AI 召喚出的迷幻夢境」。\n\n31. （後續）OpenAI 數學手稿含 abc 與 Schanuel 猜想，Anthropic 研究員先前宣稱重疊成果、OpenAI 稱獨立完成\n新聞日期：2026-12-14\n新聞來源：[Syntorak：AI news, 14 December 2026](https://www.syntorak.com/ai-news/2026-12-14)\n重點摘錄：Syntorak 整理指出，OpenAI 這批 12 份手稿還包括附明確常數的 abc 猜想與 Schanuel 猜想證明，各附主要敘述的 Lean 形式化；外部數學家數小時內就重跑了大部分 Lean 檢查。消息出現在 Anthropic 的 Levent Alpöge 宣稱取得重疊成果（但未公開證明）五天之後，OpenAI 表示研究為獨立完成、不主張優先權。目前尚無數論學家審閱這些論文，AI 數學成果的驗證與歸屬將是接下來的焦點。\n\n本期趨勢：AI 從聊天走向「主動代理」，同時安全、資安與算力不確定性一起升高。\n"
